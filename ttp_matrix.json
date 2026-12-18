@@ -1,0 +1,193 @@
+{
+ "name": "Pakistan Scam TTP Matrix (extends MITRE Fight Fraud Framework F3)",
+ "tactics": [
+  {
+   "name": "Pretext",
+   "techniques": [
+    {
+     "id": "PK-PT01",
+     "name": "Wallet company impersonation (JazzCash/Easypaisa)",
+     "orgs": [
+      "JazzCash",
+      "Easypaisa"
+     ]
+    },
+    {
+     "id": "PK-PT02",
+     "name": "Government scheme impersonation (BISP)",
+     "orgs": [
+      "BISP"
+     ]
+    },
+    {
+     "id": "PK-PT03",
+     "name": "Regulator/officer impersonation (PTA, army, bank, NADRA)",
+     "orgs": [
+      "PTA",
+      "Army",
+      "Bank",
+      "NADRA"
+     ]
+    },
+    {
+     "id": "PK-PT04",
+     "name": "Tax authority impersonation (FBR / e-challan)",
+     "orgs": [
+      "FBR"
+     ]
+    },
+    {
+     "id": "PK-PT05",
+     "name": "Courier / customs impersonation",
+     "orgs": [
+      "Courier"
+     ]
+    },
+    {
+     "id": "PK-PT06",
+     "name": "Travel agent impersonation (Hajj / Umrah)",
+     "orgs": [
+      "Travel agent"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Contact",
+   "techniques": [
+    {
+     "id": "PK-CT01",
+     "name": "Unsolicited SMS / WhatsApp / call from disposable SIM",
+     "always": true
+    }
+   ]
+  },
+  {
+   "name": "Trust-building",
+   "techniques": [
+    {
+     "id": "PK-TB01",
+     "name": "Fake prize / lucky draw",
+     "tricks": [
+      "fake_prize"
+     ]
+    },
+    {
+     "id": "PK-TB02",
+     "name": "Fear of blocked account (wallet-block call)",
+     "tricks": [
+      "account_block_fear"
+     ]
+    },
+    {
+     "id": "PK-TB03",
+     "name": "Fake government payment",
+     "tricks": [
+      "fake_govt_payment"
+     ]
+    },
+    {
+     "id": "PK-TB04",
+     "name": "Fake job offer",
+     "tricks": [
+      "fake_job"
+     ]
+    },
+    {
+     "id": "PK-TB05",
+     "name": "Fake officer / SIM block threat",
+     "tricks": [
+      "fake_officer"
+     ]
+    },
+    {
+     "id": "PK-TB06",
+     "name": "Parcel held at customs",
+     "tricks": [
+      "fake_parcel"
+     ]
+    },
+    {
+     "id": "PK-TB07",
+     "name": "Fake loan approval / loan-app threat",
+     "tricks": [
+      "fake_loan"
+     ]
+    },
+    {
+     "id": "PK-TB08",
+     "name": "Fake tax refund / e-challan",
+     "tricks": [
+      "fake_tax_refund"
+     ]
+    },
+    {
+     "id": "PK-TB09",
+     "name": "Cheap Hajj / Umrah package",
+     "tricks": [
+      "fake_travel"
+     ]
+    },
+    {
+     "id": "PK-TB10",
+     "name": "Relative in emergency",
+     "tricks": [
+      "fake_emergency"
+     ]
+    },
+    {
+     "id": "PK-TB11",
+     "name": "Fake crypto / trading profit",
+     "tricks": [
+      "fake_investment"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Harvest",
+   "techniques": [
+    {
+     "id": "PK-HV01",
+     "name": "OTP request",
+     "asks": [
+      "OTP"
+     ]
+    },
+    {
+     "id": "PK-HV02",
+     "name": "Wallet PIN request",
+     "asks": [
+      "PIN"
+     ]
+    },
+    {
+     "id": "PK-HV03",
+     "name": "CNIC request",
+     "asks": [
+      "CNIC"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cash-out",
+   "techniques": [
+    {
+     "id": "PK-CO01",
+     "name": "Advance 'processing/registration fee' to mule wallet",
+     "asks": [
+      "FEE"
+     ]
+    },
+    {
+     "id": "PK-CO02",
+     "name": "Funds moved wallet to wallet (mule accounts)",
+     "asks": [
+      "FEE"
+     ]
+    }
+   ]
+  }
+ ]
+}
