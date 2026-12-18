@@ -53,14 +53,7 @@ The dashboard text is in Roman Urdu, because it is made for Pakistani users.
 
 ## ⚙️ How it works
 
-```mermaid
-flowchart LR
-    A[Collect<br/>Discord, dashboard,<br/>text files, advisories] --> B[Protect<br/>replace numbers,<br/>CNIC, email]
-    B --> C[Extract<br/>wallet, phone,<br/>website, trick]
-    C --> D[Group<br/>messages that<br/>sound alike]
-    D --> E[Connect<br/>same wallet or<br/>website = same ring]
-    E --> F[Share<br/>dashboard, reports,<br/>STIX 2.1]
-```
+![Pipeline: collect, protect, extract, group, connect, share](docs/images/pipeline.png)
 
 ### What is allowed to join two reports
 
