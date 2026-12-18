@@ -1,0 +1,53 @@
+BEHROOPIA - HOW TO RUN (Windows)
+================================
+
+You need: Windows 10/11, Python 3.12 (or 3.11 / 3.13), internet for the first run.
+Python: https://www.python.org/downloads/  (tick "Add python.exe to PATH")
+
+EASY WAY
+--------
+1. Download the zip from GitHub (Code > Download ZIP), right-click it > Extract All.
+2. Open the extracted "BEHROOPIA" folder.
+3. Click the address bar at the top, type  cmd  and press Enter.
+4. Type:  START_BEHROOPIA.bat   and press Enter.
+   (Or just double-click START_BEHROOPIA.bat.)
+5. The dashboard opens at http://localhost:8501
+
+The first run downloads about 170 MB of packages, so use good internet.
+After that it starts in under a minute and needs no internet.
+Keep the CMD window open. Press Ctrl+C to stop.
+
+MANUAL WAY (type in CMD, inside the project folder)
+-------------------------------------------------------
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+python run_all.py
+python -m streamlit run app.py
+
+If Streamlit asks for an email, just press Enter.
+
+DISCORD BOT (optional)
+----------------------
+Keep the dashboard running and open a second CMD in the same folder.
+Type:  START_DISCORD_BOT.bat   and paste your own bot token when asked.
+How to create the bot and token: see "Discord bot" in README.md.
+Never share your token.
+
+USE YOUR OWN REAL DATA (optional)
+---------------------------------
+Put your messages in data\real_raw.txt, one message per line, then type:
+.venv\Scripts\python.exe run_all.py --real-only
+Read "Use your own real data" in README.md first.
+
+RUN THE TESTS (optional)
+------------------------
+.venv\Scripts\python.exe -m pytest -v
+
+PROBLEMS
+--------
+"Python was not found"          Install Python 3.12 and tick "Add to PATH".
+"Windows protected your PC"     Click More info > Run anyway.
+Port 8501 is already in use     Close the other BEHROOPIA window first.
+Install stopped or timed out    Run START_BEHROOPIA.bat again.
+Page does not open              Open http://localhost:8501 yourself.
