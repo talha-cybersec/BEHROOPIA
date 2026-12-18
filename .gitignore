@@ -1,0 +1,25 @@
+# Private: never commit
+*.env
+.env*
+data/real_raw.txt
+data/real_labels.csv
+data/submitted.jsonl
+data/feedback.json
+datasets/*.csv
+datasets/*.xlsx
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local files
+wheels/
+wheels.zip
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,18 @@
+stix2
+networkx
+scikit-learn
+streamlit==1.68.0
+matplotlib
+pandas
+python-telegram-bot
+pytesseract
+pillow
+requests
+beautifulsoup4
+neo4j
+# faster-whisper  # Optional: standalone voice.py only (omitted by default so Python 3.13/3.15 installs cleanly without building PyAV)
+discord.py
+pyvis
+plotly
+openpyxl
+pytest
