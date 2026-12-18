@@ -1,0 +1,201 @@
+{
+    "type": "bundle",
+    "id": "bundle--bc28c16d-1d86-4f8e-85e1-4bfa8cebada1",
+    "objects": [
+        {
+            "type": "marking-definition",
+            "spec_version": "2.1",
+            "id": "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82",
+            "created": "2017-01-20T00:00:00.000Z",
+            "definition_type": "tlp",
+            "name": "TLP:AMBER",
+            "definition": {
+                "tlp": "amber"
+            }
+        },
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--049b7091-a85e-4851-bc18-c9c5799a583a",
+            "created": "2026-12-18T20:36:48.507865Z",
+            "modified": "2026-12-18T20:36:48.507865Z",
+            "name": "BEHROOPIA",
+            "identity_class": "system"
+        },
+        {
+            "type": "x-mobile-wallet-account",
+            "spec_version": "2.1",
+            "id": "x-mobile-wallet-account--f81e96dd-bf6e-4e96-b150-46b9405cc10e",
+            "value": "0300XXX0101",
+            "provider": "mobile-wallet"
+        },
+        {
+            "type": "x-mobile-wallet-account",
+            "spec_version": "2.1",
+            "id": "x-mobile-wallet-account--475aa681-52db-4596-90ff-e41fa6b63896",
+            "value": "0301XXX0103",
+            "provider": "mobile-wallet"
+        },
+        {
+            "type": "x-mobile-wallet-account",
+            "spec_version": "2.1",
+            "id": "x-mobile-wallet-account--1c2e4a2b-0937-4b97-a058-86c61135a4c5",
+            "value": "0345XXX0102",
+            "provider": "mobile-wallet"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--63a3a27e-8615-4407-83a9-f3b2a4c8007f",
+            "value": "0303XXX0014",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--a76d7e5a-7cdc-4211-bd0a-06549423162a",
+            "value": "0305XXX0004",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--b02e72ef-e6f2-49cf-b4a7-4d6619413509",
+            "value": "0306XXX0010",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--5e0adcde-d5b3-44d5-822f-c29b56dd0953",
+            "value": "0308XXX0003",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--5878dc1e-14dc-4646-b8ad-f1e357748468",
+            "value": "0308XXX0005",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--094a9168-3f70-42fd-b4c7-554923c756db",
+            "value": "0310XXX0006",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--ec260623-5567-4fc4-b80c-856cce976ec3",
+            "value": "0311XXX0012",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--b1cfe966-b154-4823-a684-7bd221732585",
+            "value": "0332XXX0001",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--e4ca1c17-8e6b-41d1-8025-2ba7eac2ee57",
+            "value": "0340XXX0002",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--092f64b0-496c-4a70-9292-7e4ff0840c8c",
+            "value": "0340XXX0013",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--bd8fe69c-92b4-46ff-bd4c-17dde5852d29",
+            "value": "0341XXX0011",
+            "country_code": "PK"
+        },
+        {
+            "type": "url",
+            "spec_version": "2.1",
+            "id": "url--846a0af4-d581-599e-963a-55a56bde2a65",
+            "value": "hxxps://bisp-payment[.]site"
+        },
+        {
+            "type": "url",
+            "spec_version": "2.1",
+            "id": "url--087b25ee-1592-577a-8af6-8c8b76e66ac1",
+            "value": "hxxps://jazzcash-inaam[.]xyz"
+        },
+        {
+            "type": "url",
+            "spec_version": "2.1",
+            "id": "url--fdf832d5-cc86-5dd4-998b-dd67530b4e9e",
+            "value": "hxxps://jc-luckydraw[.]top"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7edb97cb-c295-489c-b02b-c95e9f08804c",
+            "created_by_ref": "identity--049b7091-a85e-4851-bc18-c9c5799a583a",
+            "created": "2026-12-18T20:36:48.510283Z",
+            "modified": "2026-12-18T20:36:48.510283Z",
+            "name": "RING-01 mule wallets (Strong evidence)",
+            "description": "Investigative lead only (evidence strength: Strong, supporting reports: 25; STIX confidence=75 is an ordinal tier, not calibrated probability or proof of guilt). Numbers masked.",
+            "pattern": "[x-mobile-wallet-account:value = '0300XXX0101']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-01T00:00:00Z",
+            "confidence": 75,
+            "object_marking_refs": [
+                "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+            ]
+        },
+        {
+            "type": "grouping",
+            "spec_version": "2.1",
+            "id": "grouping--d6127731-a4f4-457e-a5fe-3891ab51ec9f",
+            "created_by_ref": "identity--049b7091-a85e-4851-bc18-c9c5799a583a",
+            "created": "2026-12-18T20:36:48.515045Z",
+            "modified": "2026-12-18T20:36:48.515045Z",
+            "name": "RING-01",
+            "context": "suspicious-activity",
+            "object_refs": [
+                "x-mobile-wallet-account--f81e96dd-bf6e-4e96-b150-46b9405cc10e",
+                "x-mobile-wallet-account--475aa681-52db-4596-90ff-e41fa6b63896",
+                "x-mobile-wallet-account--1c2e4a2b-0937-4b97-a058-86c61135a4c5",
+                "x-phone-number--63a3a27e-8615-4407-83a9-f3b2a4c8007f",
+                "x-phone-number--a76d7e5a-7cdc-4211-bd0a-06549423162a",
+                "x-phone-number--b02e72ef-e6f2-49cf-b4a7-4d6619413509",
+                "x-phone-number--5e0adcde-d5b3-44d5-822f-c29b56dd0953",
+                "x-phone-number--5878dc1e-14dc-4646-b8ad-f1e357748468",
+                "x-phone-number--094a9168-3f70-42fd-b4c7-554923c756db",
+                "x-phone-number--ec260623-5567-4fc4-b80c-856cce976ec3",
+                "x-phone-number--b1cfe966-b154-4823-a684-7bd221732585",
+                "x-phone-number--e4ca1c17-8e6b-41d1-8025-2ba7eac2ee57",
+                "x-phone-number--092f64b0-496c-4a70-9292-7e4ff0840c8c",
+                "x-phone-number--bd8fe69c-92b4-46ff-bd4c-17dde5852d29",
+                "url--846a0af4-d581-599e-963a-55a56bde2a65",
+                "url--087b25ee-1592-577a-8af6-8c8b76e66ac1",
+                "url--fdf832d5-cc86-5dd4-998b-dd67530b4e9e",
+                "indicator--7edb97cb-c295-489c-b02b-c95e9f08804c"
+            ],
+            "labels": [
+                "Pretext",
+                "Contact",
+                "Trust-building",
+                "Harvest",
+                "Cash-out"
+            ],
+            "confidence": 75,
+            "object_marking_refs": [
+                "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+            ]
+        }
+    ]
+}

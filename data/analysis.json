@@ -1,0 +1,4074 @@
+{
+ "campaigns": [
+  {
+   "id": "camp30",
+   "name": "JazzCash - fake prize",
+   "reports": 4,
+   "report_ids": [
+    "R010",
+    "R149",
+    "R150",
+    "R155"
+   ]
+  },
+  {
+   "id": "camp22",
+   "name": "JazzCash - fake prize",
+   "reports": 9,
+   "report_ids": [
+    "R004",
+    "R007",
+    "R015",
+    "R011",
+    "R145",
+    "R148",
+    "R151",
+    "R153",
+    "R154"
+   ]
+  },
+  {
+   "id": "camp60",
+   "name": "BISP - fake govt payment",
+   "reports": 4,
+   "report_ids": [
+    "R017",
+    "R025",
+    "R024",
+    "R020"
+   ]
+  },
+  {
+   "id": "camp49",
+   "name": "PTA - account block fear",
+   "reports": 1,
+   "report_ids": [
+    "R034"
+   ]
+  },
+  {
+   "id": "camp0",
+   "name": "JazzCash - fake tax refund",
+   "reports": 12,
+   "report_ids": [
+    "R031",
+    "R027",
+    "R099",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R109",
+    "R111"
+   ]
+  },
+  {
+   "id": "camp62",
+   "name": "JazzCash - fake prize",
+   "reports": 2,
+   "report_ids": [
+    "R014",
+    "R006"
+   ]
+  },
+  {
+   "id": "camp13",
+   "name": "JazzCash - fake prize",
+   "reports": 5,
+   "report_ids": [
+    "R008",
+    "R003",
+    "R009",
+    "R002",
+    "R012"
+   ]
+  },
+  {
+   "id": "camp2",
+   "name": "Easypaisa - account block fear",
+   "reports": 6,
+   "report_ids": [
+    "R032",
+    "R029",
+    "R028",
+    "R033",
+    "R030",
+    "R026"
+   ]
+  },
+  {
+   "id": "camp3",
+   "name": "NADRA - account block fear",
+   "reports": 9,
+   "report_ids": [
+    "R038",
+    "R112",
+    "R113",
+    "R115",
+    "R116",
+    "R117",
+    "R120",
+    "R123",
+    "R124"
+   ]
+  },
+  {
+   "id": "camp24",
+   "name": "JazzCash - fake prize",
+   "reports": 7,
+   "report_ids": [
+    "R013",
+    "R001",
+    "R005",
+    "R146",
+    "R147",
+    "R152",
+    "R156"
+   ]
+  },
+  {
+   "id": "camp1",
+   "name": "BISP - fake govt payment",
+   "reports": 9,
+   "report_ids": [
+    "R018",
+    "R016",
+    "R023",
+    "R021",
+    "R019",
+    "R022",
+    "R194",
+    "R196",
+    "R207"
+   ]
+  },
+  {
+   "id": "camp7",
+   "name": "Bank - fake officer",
+   "reports": 8,
+   "report_ids": [
+    "R035",
+    "R181",
+    "R182",
+    "R184",
+    "R197",
+    "R204",
+    "R209",
+    "R210"
+   ]
+  },
+  {
+   "id": "camp46",
+   "name": "JazzCash - fake prize",
+   "reports": 1,
+   "report_ids": [
+    "R037"
+   ]
+  },
+  {
+   "id": "camp21",
+   "name": "Easypaisa - fake job",
+   "reports": 6,
+   "report_ids": [
+    "R036",
+    "R043",
+    "R044",
+    "R047",
+    "R049",
+    "R050"
+   ]
+  },
+  {
+   "id": "camp29",
+   "name": "JazzCash - fake job",
+   "reports": 7,
+   "report_ids": [
+    "R039",
+    "R040",
+    "R046",
+    "R055",
+    "R057",
+    "R058",
+    "R059"
+   ]
+  },
+  {
+   "id": "camp48",
+   "name": "JazzCash - fake job",
+   "reports": 10,
+   "report_ids": [
+    "R041",
+    "R042",
+    "R045",
+    "R048",
+    "R051",
+    "R052",
+    "R053",
+    "R054",
+    "R056",
+    "R060"
+   ]
+  },
+  {
+   "id": "camp8",
+   "name": "Courier - fake parcel",
+   "reports": 15,
+   "report_ids": [
+    "R061",
+    "R062",
+    "R064",
+    "R065",
+    "R066",
+    "R067",
+    "R070",
+    "R071",
+    "R072",
+    "R073",
+    "R074",
+    "R075",
+    "R076",
+    "R077",
+    "R079"
+   ]
+  },
+  {
+   "id": "camp15",
+   "name": "Courier - fake parcel",
+   "reports": 4,
+   "report_ids": [
+    "R063",
+    "R068",
+    "R069",
+    "R078"
+   ]
+  },
+  {
+   "id": "camp45",
+   "name": "Easypaisa - fake loan",
+   "reports": 4,
+   "report_ids": [
+    "R080",
+    "R083",
+    "R086",
+    "R096"
+   ]
+  },
+  {
+   "id": "camp44",
+   "name": "Easypaisa - fake loan",
+   "reports": 8,
+   "report_ids": [
+    "R081",
+    "R085",
+    "R087",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R094"
+   ]
+  },
+  {
+   "id": "camp37",
+   "name": "Easypaisa - fake loan",
+   "reports": 5,
+   "report_ids": [
+    "R082",
+    "R084",
+    "R088",
+    "R093",
+    "R095"
+   ]
+  },
+  {
+   "id": "camp28",
+   "name": "JazzCash - account block fear",
+   "reports": 5,
+   "report_ids": [
+    "R097",
+    "R098",
+    "R100",
+    "R108",
+    "R110"
+   ]
+  },
+  {
+   "id": "camp43",
+   "name": "PTA - fake officer",
+   "reports": 5,
+   "report_ids": [
+    "R114",
+    "R118",
+    "R119",
+    "R121",
+    "R122"
+   ]
+  },
+  {
+   "id": "camp12",
+   "name": "Travel agent - fake travel",
+   "reports": 5,
+   "report_ids": [
+    "R125",
+    "R126",
+    "R128",
+    "R132",
+    "R133"
+   ]
+  },
+  {
+   "id": "camp25",
+   "name": "Travel agent - fake travel",
+   "reports": 6,
+   "report_ids": [
+    "R127",
+    "R129",
+    "R130",
+    "R131",
+    "R134",
+    "R135"
+   ]
+  },
+  {
+   "id": "camp50",
+   "name": "Easypaisa - fake emergency",
+   "reports": 4,
+   "report_ids": [
+    "R136",
+    "R137",
+    "R140",
+    "R141"
+   ]
+  },
+  {
+   "id": "camp42",
+   "name": "Easypaisa - fake emergency",
+   "reports": 5,
+   "report_ids": [
+    "R138",
+    "R139",
+    "R142",
+    "R143",
+    "R144"
+   ]
+  },
+  {
+   "id": "camp18",
+   "name": "JazzCash - fake investment",
+   "reports": 5,
+   "report_ids": [
+    "R157",
+    "R158",
+    "R160",
+    "R162",
+    "R164"
+   ]
+  },
+  {
+   "id": "camp20",
+   "name": "JazzCash - fake investment",
+   "reports": 5,
+   "report_ids": [
+    "R159",
+    "R161",
+    "R163",
+    "R165",
+    "R166"
+   ]
+  },
+  {
+   "id": "camp27",
+   "name": "JazzCash - account block fear",
+   "reports": 4,
+   "report_ids": [
+    "R167",
+    "R168",
+    "R169",
+    "R170"
+   ]
+  },
+  {
+   "id": "camp19",
+   "name": "JazzCash - unknown",
+   "reports": 9,
+   "report_ids": [
+    "R171",
+    "R172",
+    "R173",
+    "R189",
+    "R192",
+    "R193",
+    "R208",
+    "R213",
+    "R214"
+   ]
+  },
+  {
+   "id": "camp16",
+   "name": "Easypaisa - unknown",
+   "reports": 7,
+   "report_ids": [
+    "R174",
+    "R176",
+    "R186",
+    "R187",
+    "R188",
+    "R191",
+    "R215"
+   ]
+  },
+  {
+   "id": "camp11",
+   "name": "JazzCash - unknown",
+   "reports": 7,
+   "report_ids": [
+    "R175",
+    "R178",
+    "R183",
+    "R198",
+    "R205",
+    "R211",
+    "R212"
+   ]
+  },
+  {
+   "id": "camp23",
+   "name": "JazzCash - unknown",
+   "reports": 5,
+   "report_ids": [
+    "R177",
+    "R185",
+    "R190",
+    "R199",
+    "R200"
+   ]
+  },
+  {
+   "id": "camp10",
+   "name": "JazzCash - unknown",
+   "reports": 7,
+   "report_ids": [
+    "R179",
+    "R180",
+    "R195",
+    "R201",
+    "R202",
+    "R203",
+    "R206"
+   ]
+  },
+  {
+   "id": "camp63",
+   "name": "BISP - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL001"
+   ]
+  },
+  {
+   "id": "camp51",
+   "name": "Bank - account block fear",
+   "reports": 1,
+   "report_ids": [
+    "REAL002"
+   ]
+  },
+  {
+   "id": "camp59",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL003"
+   ]
+  },
+  {
+   "id": "camp14",
+   "name": "Unknown - unknown",
+   "reports": 2,
+   "report_ids": [
+    "REAL004",
+    "REAL005"
+   ]
+  },
+  {
+   "id": "camp41",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL006"
+   ]
+  },
+  {
+   "id": "camp9",
+   "name": "BISP - fake govt payment",
+   "reports": 2,
+   "report_ids": [
+    "REAL007",
+    "REAL008"
+   ]
+  },
+  {
+   "id": "camp5",
+   "name": "Unknown - fake govt payment",
+   "reports": 2,
+   "report_ids": [
+    "REAL009",
+    "REAL010"
+   ]
+  },
+  {
+   "id": "camp32",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL011"
+   ]
+  },
+  {
+   "id": "camp57",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL012"
+   ]
+  },
+  {
+   "id": "camp35",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL013"
+   ]
+  },
+  {
+   "id": "camp31",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL014"
+   ]
+  },
+  {
+   "id": "camp53",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL015"
+   ]
+  },
+  {
+   "id": "camp34",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL016"
+   ]
+  },
+  {
+   "id": "camp6",
+   "name": "Unknown - unknown",
+   "reports": 2,
+   "report_ids": [
+    "REAL017",
+    "REAL018"
+   ]
+  },
+  {
+   "id": "camp61",
+   "name": "FBR - fake tax refund",
+   "reports": 1,
+   "report_ids": [
+    "REAL019"
+   ]
+  },
+  {
+   "id": "camp4",
+   "name": "Unknown - account block fear",
+   "reports": 7,
+   "report_ids": [
+    "REAL020",
+    "REAL023",
+    "REAL025",
+    "REAL026",
+    "REAL027",
+    "REAL028",
+    "REAL043"
+   ]
+  },
+  {
+   "id": "camp54",
+   "name": "Unknown - fake prize",
+   "reports": 1,
+   "report_ids": [
+    "REAL021"
+   ]
+  },
+  {
+   "id": "camp58",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL022"
+   ]
+  },
+  {
+   "id": "camp38",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL024"
+   ]
+  },
+  {
+   "id": "camp47",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL029"
+   ]
+  },
+  {
+   "id": "camp56",
+   "name": "Unknown - account block fear",
+   "reports": 1,
+   "report_ids": [
+    "REAL030"
+   ]
+  },
+  {
+   "id": "camp17",
+   "name": "Unknown - unknown",
+   "reports": 8,
+   "report_ids": [
+    "REAL031",
+    "REAL032",
+    "REAL033",
+    "REAL034",
+    "REAL035",
+    "REAL036",
+    "REAL037",
+    "REAL041"
+   ]
+  },
+  {
+   "id": "camp52",
+   "name": "Unknown - account block fear",
+   "reports": 1,
+   "report_ids": [
+    "REAL038"
+   ]
+  },
+  {
+   "id": "camp39",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL039"
+   ]
+  },
+  {
+   "id": "camp33",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL040"
+   ]
+  },
+  {
+   "id": "camp40",
+   "name": "Unknown - unknown",
+   "reports": 1,
+   "report_ids": [
+    "REAL042"
+   ]
+  },
+  {
+   "id": "camp55",
+   "name": "PTA - account block fear",
+   "reports": 1,
+   "report_ids": [
+    "PUB001"
+   ]
+  },
+  {
+   "id": "camp36",
+   "name": "JazzCash - unknown",
+   "reports": 1,
+   "report_ids": [
+    "PUB002"
+   ]
+  },
+  {
+   "id": "camp26",
+   "name": "BISP - fake govt payment",
+   "reports": 1,
+   "report_ids": [
+    "PUB003"
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "ring_id": "RING-01",
+   "wallets": [
+    "03005550101",
+    "03015550103",
+    "03455550102"
+   ],
+   "urls": [
+    "bisp-payment.site",
+    "jazzcash-inaam.xyz",
+    "jc-luckydraw.top"
+   ],
+   "phones": [
+    "03035550014",
+    "03055550004",
+    "03065550010",
+    "03085550003",
+    "03085550005",
+    "03105550006",
+    "03115550012",
+    "03325550001",
+    "03405550002",
+    "03405550013",
+    "03415550011"
+   ],
+   "campaigns": [
+    "camp1",
+    "camp13",
+    "camp22",
+    "camp24",
+    "camp30",
+    "camp60",
+    "camp62"
+   ],
+   "report_ids": [
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "R005",
+    "R006",
+    "R007",
+    "R008",
+    "R009",
+    "R010",
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R021",
+    "R022",
+    "R023",
+    "R024",
+    "R025"
+   ],
+   "reports": 25,
+   "evidence_strength": "Strong",
+   "evidence_score": 36.85,
+   "evidence_breakdown": {
+    "independent_reports": 25,
+    "campaigns_linked": 7,
+    "shared_wallet_links": 3,
+    "shared_url_links": 3,
+    "script_similarity_links": 6,
+    "shared_phone_links": 8,
+    "cross_campaign_bridges": 6,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0300XXX0101",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 11,
+     "supporting_campaigns": 6,
+     "report_ids": [
+      "R002",
+      "R003",
+      "R005",
+      "R007",
+      "R008",
+      "R012",
+      "R014",
+      "R016",
+      "R017",
+      "R021",
+      "R022"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0300XXX0101 (JazzCash) appears in 11 independent report(s) across 6 campaign(s)."
+    },
+    {
+     "indicator": "0301XXX0103",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 6,
+     "supporting_campaigns": 5,
+     "report_ids": [
+      "R006",
+      "R010",
+      "R015",
+      "R019",
+      "R023",
+      "R024"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0301XXX0103 (JazzCash) appears in 6 independent report(s) across 5 campaign(s)."
+    },
+    {
+     "indicator": "0345XXX0102",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 8,
+     "supporting_campaigns": 5,
+     "report_ids": [
+      "R001",
+      "R004",
+      "R009",
+      "R011",
+      "R013",
+      "R018",
+      "R020",
+      "R025"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0345XXX0102 (Easypaisa) appears in 8 independent report(s) across 5 campaign(s)."
+    },
+    {
+     "indicator": "bisp-payment[.]site",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 6,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R017",
+      "R019",
+      "R021",
+      "R023",
+      "R024",
+      "R025"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL bisp-payment[.]site appears in 6 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "jazzcash-inaam[.]xyz",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 8,
+     "supporting_campaigns": 5,
+     "report_ids": [
+      "R002",
+      "R007",
+      "R012",
+      "R014",
+      "R015",
+      "R016",
+      "R018",
+      "R020"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL jazzcash-inaam[.]xyz appears in 8 independent report(s) across 5 campaign(s)."
+    },
+    {
+     "indicator": "jc-luckydraw[.]top",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 4,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R001",
+      "R003",
+      "R006",
+      "R008"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL jc-luckydraw[.]top appears in 4 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "camp1",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 6,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R016",
+      "R018",
+      "R019",
+      "R021",
+      "R022",
+      "R023"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp1 shares a specific script across 3 wallets in 6 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp13",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R002",
+      "R003",
+      "R008",
+      "R009",
+      "R012"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp13 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp22",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 4,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R004",
+      "R007",
+      "R011",
+      "R015"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp22 shares a specific script across 3 wallets in 4 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp24",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 3,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R001",
+      "R005",
+      "R013"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp24 shares a specific script across 2 wallets in 3 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp60",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 4,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R017",
+      "R020",
+      "R024",
+      "R025"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp60 shares a specific script across 3 wallets in 4 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp62",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R006",
+      "R014"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp62 shares a specific script across 2 wallets in 2 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0303XXX0014",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R019",
+      "R022",
+      "R023"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0303XXX0014 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0305XXX0004",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R003",
+      "R007",
+      "R013"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0305XXX0004 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0308XXX0005",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R001",
+      "R005"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0308XXX0005 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0310XXX0006",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R008",
+      "R010",
+      "R015"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0310XXX0006 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0311XXX0012",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R017",
+      "R025"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0311XXX0012 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0332XXX0001",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 5,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R002",
+      "R006",
+      "R009",
+      "R011",
+      "R012"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0332XXX0001 appears in 5 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0340XXX0013",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R020",
+      "R024"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0340XXX0013 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0341XXX0011",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R016",
+      "R018"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0341XXX0011 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 25 independent report(s) across 7 scam campaign(s).",
+    "3 shared wallet indicator(s) anchor cash-out links (strongest: 0300XXX0101 in 11 reports across 6 campaign(s)).",
+    "3 shared phishing domain(s) corroborate infrastructure overlap.",
+    "6 hard indicator(s) bridge multiple scam campaigns.",
+    "6 specific campaign script(s) provide secondary corroboration.",
+    "8 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     },
+     {
+      "id": "PK-PT02",
+      "name": "Government scheme impersonation (BISP)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB01",
+      "name": "Fake prize / lucky draw"
+     },
+     {
+      "id": "PK-TB03",
+      "name": "Fake government payment"
+     }
+    ],
+    "Harvest": [
+     {
+      "id": "PK-HV01",
+      "name": "OTP request"
+     },
+     {
+      "id": "PK-HV03",
+      "name": "CNIC request"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_govt_payment",
+     "fake_prize"
+    ],
+    "infrastructure": {
+     "wallets": 3,
+     "phones": 11,
+     "urls": 3
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-02",
+   "wallets": [
+    "03045550402",
+    "03465550401"
+   ],
+   "urls": [
+    "easy-kamai.online",
+    "ghar-job.site"
+   ],
+   "phones": [
+    "03095550501",
+    "03315550500",
+    "03325550504",
+    "03365550502",
+    "03485550503"
+   ],
+   "campaigns": [
+    "camp21",
+    "camp29",
+    "camp48"
+   ],
+   "report_ids": [
+    "R039",
+    "R040",
+    "R041",
+    "R042",
+    "R043",
+    "R044",
+    "R045",
+    "R046",
+    "R047",
+    "R048",
+    "R049",
+    "R050",
+    "R051",
+    "R052",
+    "R053",
+    "R054",
+    "R055",
+    "R056",
+    "R057",
+    "R058",
+    "R059",
+    "R060"
+   ],
+   "reports": 22,
+   "evidence_strength": "Strong",
+   "evidence_score": 24.85,
+   "evidence_breakdown": {
+    "independent_reports": 22,
+    "campaigns_linked": 3,
+    "shared_wallet_links": 2,
+    "shared_url_links": 2,
+    "script_similarity_links": 3,
+    "shared_phone_links": 5,
+    "cross_campaign_bridges": 4,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0304XXX0402",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 13,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R039",
+      "R040",
+      "R041",
+      "R042",
+      "R044",
+      "R045",
+      "R047",
+      "R048",
+      "R051",
+      "R055",
+      "R057",
+      "R059",
+      "R060"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0304XXX0402 (JazzCash) appears in 13 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "0346XXX0401",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 9,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R043",
+      "R046",
+      "R049",
+      "R050",
+      "R052",
+      "R053",
+      "R054",
+      "R056",
+      "R058"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0346XXX0401 (Easypaisa) appears in 9 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "easy-kamai[.]online",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 8,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R039",
+      "R043",
+      "R045",
+      "R046",
+      "R050",
+      "R052",
+      "R055",
+      "R059"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL easy-kamai[.]online appears in 8 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "ghar-job[.]site",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 4,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R041",
+      "R044",
+      "R049",
+      "R060"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL ghar-job[.]site appears in 4 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "camp21",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R043",
+      "R044",
+      "R047",
+      "R049",
+      "R050"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp21 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp29",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 7,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R039",
+      "R040",
+      "R046",
+      "R055",
+      "R057",
+      "R058",
+      "R059"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp29 shares a specific script across 2 wallets in 7 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp48",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 10,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R041",
+      "R042",
+      "R045",
+      "R048",
+      "R051",
+      "R052",
+      "R053",
+      "R054",
+      "R056",
+      "R060"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp48 shares a specific script across 2 wallets in 10 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0309XXX0501",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R042",
+      "R045"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0309XXX0501 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0331XXX0500",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R047",
+      "R048"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0331XXX0500 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0332XXX0504",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 6,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R039",
+      "R043",
+      "R044",
+      "R051",
+      "R053",
+      "R054"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0332XXX0504 appears in 6 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0336XXX0502",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 6,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R040",
+      "R041",
+      "R050",
+      "R055",
+      "R057",
+      "R059"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0336XXX0502 appears in 6 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0348XXX0503",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 6,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R046",
+      "R049",
+      "R052",
+      "R056",
+      "R058",
+      "R060"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0348XXX0503 appears in 6 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 22 independent report(s) across 3 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0304XXX0402 in 13 reports across 3 campaign(s)).",
+    "2 shared phishing domain(s) corroborate infrastructure overlap.",
+    "4 hard indicator(s) bridge multiple scam campaigns.",
+    "3 specific campaign script(s) provide secondary corroboration.",
+    "5 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB04",
+      "name": "Fake job offer"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_job"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 5,
+     "urls": 2
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-03",
+   "wallets": [
+    "03025550411",
+    "03055550412",
+    "03435550413"
+   ],
+   "urls": [
+    "parcel-tracking.top"
+   ],
+   "phones": [
+    "03045550509",
+    "03315550505",
+    "03395550507",
+    "03405550508",
+    "03415550506"
+   ],
+   "campaigns": [
+    "camp15",
+    "camp8"
+   ],
+   "report_ids": [
+    "R061",
+    "R062",
+    "R063",
+    "R064",
+    "R065",
+    "R066",
+    "R067",
+    "R068",
+    "R069",
+    "R070",
+    "R071",
+    "R072",
+    "R073",
+    "R074",
+    "R075",
+    "R076",
+    "R077",
+    "R078",
+    "R079"
+   ],
+   "reports": 19,
+   "evidence_strength": "Strong",
+   "evidence_score": 22.8,
+   "evidence_breakdown": {
+    "independent_reports": 19,
+    "campaigns_linked": 2,
+    "shared_wallet_links": 3,
+    "shared_url_links": 1,
+    "script_similarity_links": 2,
+    "shared_phone_links": 5,
+    "cross_campaign_bridges": 3,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0302XXX0411",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 3,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R061",
+      "R064",
+      "R072"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0302XXX0411 (JazzCash) appears in 3 independent report(s) across 1 campaign(s)."
+    },
+    {
+     "indicator": "0305XXX0412",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 11,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R062",
+      "R065",
+      "R066",
+      "R067",
+      "R069",
+      "R070",
+      "R071",
+      "R073",
+      "R077",
+      "R078",
+      "R079"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0305XXX0412 (JazzCash) appears in 11 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "0343XXX0413",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 5,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R063",
+      "R068",
+      "R074",
+      "R075",
+      "R076"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0343XXX0413 (Easypaisa) appears in 5 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "parcel-tracking[.]top",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 8,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R064",
+      "R066",
+      "R067",
+      "R068",
+      "R069",
+      "R070",
+      "R071",
+      "R076"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL parcel-tracking[.]top appears in 8 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "camp15",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 4,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R063",
+      "R068",
+      "R069",
+      "R078"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp15 shares a specific script across 2 wallets in 4 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp8",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 15,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R061",
+      "R062",
+      "R064",
+      "R065",
+      "R066",
+      "R067",
+      "R070",
+      "R071",
+      "R072",
+      "R073",
+      "R074",
+      "R075",
+      "R076",
+      "R077",
+      "R079"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp8 shares a specific script across 3 wallets in 15 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0304XXX0509",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R063",
+      "R077",
+      "R079"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0304XXX0509 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0331XXX0505",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 4,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R064",
+      "R065",
+      "R066",
+      "R076"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0331XXX0505 appears in 4 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0339XXX0507",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R067",
+      "R068",
+      "R074"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0339XXX0507 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0340XXX0508",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 4,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R061",
+      "R072",
+      "R073",
+      "R078"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0340XXX0508 appears in 4 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0341XXX0506",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 5,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R062",
+      "R069",
+      "R070",
+      "R071",
+      "R075"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0341XXX0506 appears in 5 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 19 independent report(s) across 2 scam campaign(s).",
+    "3 shared wallet indicator(s) anchor cash-out links (strongest: 0305XXX0412 in 11 reports across 2 campaign(s)).",
+    "1 shared phishing domain(s) corroborate infrastructure overlap.",
+    "3 hard indicator(s) bridge multiple scam campaigns.",
+    "2 specific campaign script(s) provide secondary corroboration.",
+    "5 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     },
+     {
+      "id": "PK-PT05",
+      "name": "Courier / customs impersonation"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB06",
+      "name": "Parcel held at customs"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_parcel"
+    ],
+    "infrastructure": {
+     "wallets": 3,
+     "phones": 5,
+     "urls": 1
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-04",
+   "wallets": [
+    "03415550422",
+    "03475550421"
+   ],
+   "urls": [
+    "asaan-qarza.info",
+    "fori-loan.click"
+   ],
+   "phones": [
+    "03095550513",
+    "03115550510",
+    "03115550511",
+    "03345550512"
+   ],
+   "campaigns": [
+    "camp37",
+    "camp44",
+    "camp45"
+   ],
+   "report_ids": [
+    "R080",
+    "R081",
+    "R082",
+    "R083",
+    "R084",
+    "R085",
+    "R086",
+    "R087",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094",
+    "R095",
+    "R096"
+   ],
+   "reports": 17,
+   "evidence_strength": "Strong",
+   "evidence_score": 25.3,
+   "evidence_breakdown": {
+    "independent_reports": 17,
+    "campaigns_linked": 3,
+    "shared_wallet_links": 2,
+    "shared_url_links": 2,
+    "script_similarity_links": 2,
+    "shared_phone_links": 4,
+    "cross_campaign_bridges": 4,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0341XXX0422",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 8,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R084",
+      "R088",
+      "R090",
+      "R091",
+      "R092",
+      "R093",
+      "R094",
+      "R095"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0341XXX0422 (Easypaisa) appears in 8 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "0347XXX0421",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 9,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R080",
+      "R081",
+      "R082",
+      "R083",
+      "R085",
+      "R086",
+      "R087",
+      "R089",
+      "R096"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0347XXX0421 (Easypaisa) appears in 9 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "asaan-qarza[.]info",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 5,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R084",
+      "R088",
+      "R089",
+      "R091",
+      "R096"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL asaan-qarza[.]info appears in 5 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "fori-loan[.]click",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 5,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R080",
+      "R082",
+      "R083",
+      "R086",
+      "R090"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL fori-loan[.]click appears in 5 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "camp37",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R082",
+      "R084",
+      "R088",
+      "R093",
+      "R095"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp37 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp44",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 8,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R081",
+      "R085",
+      "R087",
+      "R089",
+      "R090",
+      "R091",
+      "R092",
+      "R094"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp44 shares a specific script across 2 wallets in 8 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0309XXX0513",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R083",
+      "R093",
+      "R095"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0309XXX0513 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0311XXX0510",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 5,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R082",
+      "R087",
+      "R089",
+      "R091",
+      "R094"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0311XXX0510 appears in 5 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0311XXX0511",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 5,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R081",
+      "R084",
+      "R085",
+      "R086",
+      "R088"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0311XXX0511 appears in 5 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0334XXX0512",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 4,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R080",
+      "R090",
+      "R092",
+      "R096"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0334XXX0512 appears in 4 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 17 independent report(s) across 3 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0347XXX0421 in 9 reports across 3 campaign(s)).",
+    "2 shared phishing domain(s) corroborate infrastructure overlap.",
+    "4 hard indicator(s) bridge multiple scam campaigns.",
+    "2 specific campaign script(s) provide secondary corroboration.",
+    "4 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB07",
+      "name": "Fake loan approval / loan-app threat"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_loan"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 4,
+     "urls": 2
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-05",
+   "wallets": [
+    "03075550431",
+    "03085550432"
+   ],
+   "urls": [
+    "fbr-refund.live"
+   ],
+   "phones": [
+    "03085550514",
+    "03135550516",
+    "03185550517",
+    "03345550515"
+   ],
+   "campaigns": [
+    "camp0",
+    "camp28"
+   ],
+   "report_ids": [
+    "R097",
+    "R098",
+    "R099",
+    "R100",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R110",
+    "R111"
+   ],
+   "reports": 15,
+   "evidence_strength": "Strong",
+   "evidence_score": 16.95,
+   "evidence_breakdown": {
+    "independent_reports": 15,
+    "campaigns_linked": 2,
+    "shared_wallet_links": 2,
+    "shared_url_links": 1,
+    "script_similarity_links": 1,
+    "shared_phone_links": 4,
+    "cross_campaign_bridges": 2,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0307XXX0431",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 4,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R101",
+      "R107",
+      "R109",
+      "R111"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0307XXX0431 (JazzCash) appears in 4 independent report(s) across 1 campaign(s)."
+    },
+    {
+     "indicator": "0308XXX0432",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 11,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R097",
+      "R098",
+      "R099",
+      "R100",
+      "R102",
+      "R103",
+      "R104",
+      "R105",
+      "R106",
+      "R108",
+      "R110"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0308XXX0432 (JazzCash) appears in 11 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "fbr-refund[.]live",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 10,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R097",
+      "R098",
+      "R101",
+      "R102",
+      "R103",
+      "R105",
+      "R106",
+      "R107",
+      "R108",
+      "R111"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL fbr-refund[.]live appears in 10 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "camp0",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 10,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R099",
+      "R101",
+      "R102",
+      "R103",
+      "R104",
+      "R105",
+      "R106",
+      "R107",
+      "R109",
+      "R111"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp0 shares a specific script across 2 wallets in 10 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0308XXX0514",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 6,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R098",
+      "R099",
+      "R101",
+      "R102",
+      "R110",
+      "R111"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0308XXX0514 appears in 6 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0313XXX0516",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 4,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R097",
+      "R100",
+      "R107",
+      "R108"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0313XXX0516 appears in 4 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0318XXX0517",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R103",
+      "R104"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0318XXX0517 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0334XXX0515",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R105",
+      "R106",
+      "R109"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0334XXX0515 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 15 independent report(s) across 2 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0308XXX0432 in 11 reports across 2 campaign(s)).",
+    "1 shared phishing domain(s) corroborate infrastructure overlap.",
+    "2 hard indicator(s) bridge multiple scam campaigns.",
+    "1 specific campaign script(s) provide secondary corroboration.",
+    "4 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     },
+     {
+      "id": "PK-PT04",
+      "name": "Tax authority impersonation (FBR / e-challan)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB02",
+      "name": "Fear of blocked account (wallet-block call)"
+     },
+     {
+      "id": "PK-TB08",
+      "name": "Fake tax refund / e-challan"
+     }
+    ],
+    "Harvest": [
+     {
+      "id": "PK-HV03",
+      "name": "CNIC request"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "account_block_fear",
+     "fake_tax_refund"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 4,
+     "urls": 1
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-06",
+   "wallets": [
+    "03095550442",
+    "03445550441"
+   ],
+   "urls": [
+    "sim-verify.icu"
+   ],
+   "phones": [
+    "03055550518",
+    "03145550521",
+    "03175550519",
+    "03315550520"
+   ],
+   "campaigns": [
+    "camp3",
+    "camp43"
+   ],
+   "report_ids": [
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R116",
+    "R117",
+    "R118",
+    "R119",
+    "R120",
+    "R121",
+    "R122",
+    "R123",
+    "R124"
+   ],
+   "reports": 13,
+   "evidence_strength": "Strong",
+   "evidence_score": 19.8,
+   "evidence_breakdown": {
+    "independent_reports": 13,
+    "campaigns_linked": 2,
+    "shared_wallet_links": 2,
+    "shared_url_links": 1,
+    "script_similarity_links": 2,
+    "shared_phone_links": 4,
+    "cross_campaign_bridges": 3,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0309XXX0442",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 5,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R112",
+      "R115",
+      "R119",
+      "R120",
+      "R121"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0309XXX0442 (JazzCash) appears in 5 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "0344XXX0441",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 8,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R113",
+      "R114",
+      "R116",
+      "R117",
+      "R118",
+      "R122",
+      "R123",
+      "R124"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0344XXX0441 (Easypaisa) appears in 8 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "sim-verify[.]icu",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 9,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R114",
+      "R115",
+      "R116",
+      "R117",
+      "R119",
+      "R121",
+      "R122",
+      "R123",
+      "R124"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL sim-verify[.]icu appears in 9 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "camp3",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 8,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R112",
+      "R113",
+      "R115",
+      "R116",
+      "R117",
+      "R120",
+      "R123",
+      "R124"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp3 shares a specific script across 2 wallets in 8 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp43",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R114",
+      "R118",
+      "R119",
+      "R121",
+      "R122"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp43 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0305XXX0518",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 4,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R114",
+      "R115",
+      "R122",
+      "R123"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0305XXX0518 appears in 4 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0314XXX0521",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 5,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R113",
+      "R117",
+      "R118",
+      "R119",
+      "R121"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0314XXX0521 appears in 5 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0317XXX0519",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R112",
+      "R116"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0317XXX0519 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0331XXX0520",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R120",
+      "R124"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0331XXX0520 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 13 independent report(s) across 2 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0344XXX0441 in 8 reports across 2 campaign(s)).",
+    "1 shared phishing domain(s) corroborate infrastructure overlap.",
+    "3 hard indicator(s) bridge multiple scam campaigns.",
+    "2 specific campaign script(s) provide secondary corroboration.",
+    "4 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     },
+     {
+      "id": "PK-PT03",
+      "name": "Regulator/officer impersonation (PTA, army, bank, NADRA)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB02",
+      "name": "Fear of blocked account (wallet-block call)"
+     },
+     {
+      "id": "PK-TB05",
+      "name": "Fake officer / SIM block threat"
+     }
+    ],
+    "Harvest": [
+     {
+      "id": "PK-HV03",
+      "name": "CNIC request"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "account_block_fear",
+     "fake_officer"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 4,
+     "urls": 1
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-07",
+   "wallets": [
+    "03015550472",
+    "03035550471"
+   ],
+   "urls": [
+    "jazz-inaam-claim.online"
+   ],
+   "phones": [
+    "03085550532",
+    "03195550534",
+    "03405550531",
+    "03455550533"
+   ],
+   "campaigns": [
+    "camp22",
+    "camp24",
+    "camp30"
+   ],
+   "report_ids": [
+    "R145",
+    "R146",
+    "R147",
+    "R148",
+    "R149",
+    "R150",
+    "R151",
+    "R152",
+    "R153",
+    "R154",
+    "R155",
+    "R156"
+   ],
+   "reports": 12,
+   "evidence_strength": "Strong",
+   "evidence_score": 17.8,
+   "evidence_breakdown": {
+    "independent_reports": 12,
+    "campaigns_linked": 3,
+    "shared_wallet_links": 2,
+    "shared_url_links": 1,
+    "script_similarity_links": 2,
+    "shared_phone_links": 4,
+    "cross_campaign_bridges": 3,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0301XXX0472",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R151",
+      "R153",
+      "R156"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0301XXX0472 (JazzCash) appears in 3 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "0303XXX0471",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 9,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R145",
+      "R146",
+      "R147",
+      "R148",
+      "R149",
+      "R150",
+      "R152",
+      "R154",
+      "R155"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0303XXX0471 (JazzCash) appears in 9 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "jazz-inaam-claim[.]online",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 7,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R145",
+      "R147",
+      "R150",
+      "R151",
+      "R153",
+      "R154",
+      "R156"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL jazz-inaam-claim[.]online appears in 7 independent report(s) across 3 campaign(s)."
+    },
+    {
+     "indicator": "camp22",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R145",
+      "R148",
+      "R151",
+      "R153",
+      "R154"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp22 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp24",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 4,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R146",
+      "R147",
+      "R152",
+      "R156"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp24 shares a specific script across 2 wallets in 4 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0308XXX0532",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R153",
+      "R154"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0308XXX0532 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0319XXX0534",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R150",
+      "R151",
+      "R155"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0319XXX0534 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0340XXX0531",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R145",
+      "R147"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0340XXX0531 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0345XXX0533",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 5,
+     "supporting_campaigns": 3,
+     "report_ids": [
+      "R146",
+      "R148",
+      "R149",
+      "R152",
+      "R156"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0345XXX0533 appears in 5 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 12 independent report(s) across 3 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0303XXX0471 in 9 reports across 3 campaign(s)).",
+    "1 shared phishing domain(s) corroborate infrastructure overlap.",
+    "3 hard indicator(s) bridge multiple scam campaigns.",
+    "2 specific campaign script(s) provide secondary corroboration.",
+    "4 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB01",
+      "name": "Fake prize / lucky draw"
+     }
+    ],
+    "Harvest": [
+     {
+      "id": "PK-HV01",
+      "name": "OTP request"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_prize"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 4,
+     "urls": 1
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-08",
+   "wallets": [
+    "03065550451",
+    "03425550452"
+   ],
+   "urls": [
+    "umrah-package.shop"
+   ],
+   "phones": [
+    "03195550522",
+    "03385550524",
+    "03485550523"
+   ],
+   "campaigns": [
+    "camp12",
+    "camp25"
+   ],
+   "report_ids": [
+    "R125",
+    "R126",
+    "R127",
+    "R128",
+    "R129",
+    "R130",
+    "R131",
+    "R132",
+    "R133",
+    "R134",
+    "R135"
+   ],
+   "reports": 11,
+   "evidence_strength": "Strong",
+   "evidence_score": 17.2,
+   "evidence_breakdown": {
+    "independent_reports": 11,
+    "campaigns_linked": 2,
+    "shared_wallet_links": 2,
+    "shared_url_links": 1,
+    "script_similarity_links": 2,
+    "shared_phone_links": 3,
+    "cross_campaign_bridges": 3,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0306XXX0451",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 4,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R125",
+      "R126",
+      "R131",
+      "R134"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0306XXX0451 (JazzCash) appears in 4 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "0342XXX0452",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 7,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R127",
+      "R128",
+      "R129",
+      "R130",
+      "R132",
+      "R133",
+      "R135"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0342XXX0452 (Easypaisa) appears in 7 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "umrah-package[.]shop",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R129",
+      "R131",
+      "R132"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL umrah-package[.]shop appears in 3 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "camp12",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R125",
+      "R126",
+      "R128",
+      "R132",
+      "R133"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp12 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp25",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 6,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R127",
+      "R129",
+      "R130",
+      "R131",
+      "R134",
+      "R135"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp25 shares a specific script across 2 wallets in 6 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0319XXX0522",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R127",
+      "R133"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0319XXX0522 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0338XXX0524",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R126",
+      "R134",
+      "R135"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0338XXX0524 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0348XXX0523",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 6,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R125",
+      "R128",
+      "R129",
+      "R130",
+      "R131",
+      "R132"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0348XXX0523 appears in 6 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 11 independent report(s) across 2 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0342XXX0452 in 7 reports across 2 campaign(s)).",
+    "1 shared phishing domain(s) corroborate infrastructure overlap.",
+    "3 hard indicator(s) bridge multiple scam campaigns.",
+    "2 specific campaign script(s) provide secondary corroboration.",
+    "3 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     },
+     {
+      "id": "PK-PT06",
+      "name": "Travel agent impersonation (Hajj / Umrah)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB09",
+      "name": "Cheap Hajj / Umrah package"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_travel"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 3,
+     "urls": 1
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-09",
+   "wallets": [
+    "03005550482",
+    "03485550481"
+   ],
+   "urls": [
+    "crypto-double.vip"
+   ],
+   "phones": [
+    "03045550535",
+    "03055550536",
+    "03315550505",
+    "03415550506"
+   ],
+   "campaigns": [
+    "camp18",
+    "camp20"
+   ],
+   "report_ids": [
+    "R157",
+    "R158",
+    "R159",
+    "R160",
+    "R161",
+    "R162",
+    "R163",
+    "R164",
+    "R165",
+    "R166"
+   ],
+   "reports": 10,
+   "evidence_strength": "Strong",
+   "evidence_score": 18.8,
+   "evidence_breakdown": {
+    "independent_reports": 10,
+    "campaigns_linked": 2,
+    "shared_wallet_links": 2,
+    "shared_url_links": 1,
+    "script_similarity_links": 2,
+    "shared_phone_links": 3,
+    "cross_campaign_bridges": 3,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0300XXX0482",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 6,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R157",
+      "R158",
+      "R160",
+      "R161",
+      "R165",
+      "R166"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0300XXX0482 (JazzCash) appears in 6 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "0348XXX0481",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 4,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R159",
+      "R162",
+      "R163",
+      "R164"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0348XXX0481 (Easypaisa) appears in 4 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "crypto-double[.]vip",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 7,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R157",
+      "R158",
+      "R160",
+      "R162",
+      "R163",
+      "R165",
+      "R166"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL crypto-double[.]vip appears in 7 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "camp18",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R157",
+      "R158",
+      "R160",
+      "R162",
+      "R164"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp18 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "camp20",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 5,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R159",
+      "R161",
+      "R163",
+      "R165",
+      "R166"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp20 shares a specific script across 2 wallets in 5 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0304XXX0535",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R162",
+      "R163",
+      "R165"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0304XXX0535 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0305XXX0536",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R157",
+      "R159",
+      "R161"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0305XXX0536 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0341XXX0506",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R158",
+      "R164",
+      "R166"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0341XXX0506 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 10 independent report(s) across 2 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0300XXX0482 in 6 reports across 2 campaign(s)).",
+    "1 shared phishing domain(s) corroborate infrastructure overlap.",
+    "3 hard indicator(s) bridge multiple scam campaigns.",
+    "2 specific campaign script(s) provide secondary corroboration.",
+    "3 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB11",
+      "name": "Fake crypto / trading profit"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_investment"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 4,
+     "urls": 1
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-10",
+   "wallets": [
+    "03495550461"
+   ],
+   "urls": [],
+   "phones": [
+    "03095550525",
+    "03135550530",
+    "03195550526",
+    "03335550527",
+    "03355550529"
+   ],
+   "campaigns": [
+    "camp42",
+    "camp50"
+   ],
+   "report_ids": [
+    "R136",
+    "R137",
+    "R138",
+    "R139",
+    "R140",
+    "R141",
+    "R142",
+    "R143",
+    "R144"
+   ],
+   "reports": 9,
+   "evidence_strength": "Strong",
+   "evidence_score": 7.1,
+   "evidence_breakdown": {
+    "independent_reports": 9,
+    "campaigns_linked": 2,
+    "shared_wallet_links": 1,
+    "shared_url_links": 0,
+    "script_similarity_links": 0,
+    "shared_phone_links": 4,
+    "cross_campaign_bridges": 1,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0349XXX0461",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 9,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R136",
+      "R137",
+      "R138",
+      "R139",
+      "R140",
+      "R141",
+      "R142",
+      "R143",
+      "R144"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0349XXX0461 (Easypaisa) appears in 9 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "0309XXX0525",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R136",
+      "R142"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0309XXX0525 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0313XXX0530",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R138",
+      "R139"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0313XXX0530 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0333XXX0527",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R141",
+      "R143"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0333XXX0527 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0335XXX0529",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R137",
+      "R144"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0335XXX0529 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 9 independent report(s) across 2 scam campaign(s).",
+    "1 shared wallet indicator(s) anchor cash-out links (strongest: 0349XXX0461 in 9 reports across 2 campaign(s)).",
+    "1 hard indicator(s) bridge multiple scam campaigns.",
+    "4 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB10",
+      "name": "Relative in emergency"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "fake_emergency"
+    ],
+    "infrastructure": {
+     "wallets": 1,
+     "phones": 5,
+     "urls": 0
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-11",
+   "wallets": [
+    "03125550202",
+    "03335550201"
+   ],
+   "urls": [
+    "easypaisa-unblock.online"
+   ],
+   "phones": [
+    "03095550020",
+    "03105550022",
+    "03145550023",
+    "03405550021"
+   ],
+   "campaigns": [
+    "camp0",
+    "camp2"
+   ],
+   "report_ids": [
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032",
+    "R033"
+   ],
+   "reports": 8,
+   "evidence_strength": "Strong",
+   "evidence_score": 14.95,
+   "evidence_breakdown": {
+    "independent_reports": 8,
+    "campaigns_linked": 2,
+    "shared_wallet_links": 2,
+    "shared_url_links": 1,
+    "script_similarity_links": 1,
+    "shared_phone_links": 3,
+    "cross_campaign_bridges": 2,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0312XXX0202",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R030",
+      "R032"
+     ],
+     "strength": "Moderate",
+     "explanation": "Masked wallet 0312XXX0202 (JazzCash) appears in 2 independent report(s) across 1 campaign(s)."
+    },
+    {
+     "indicator": "0333XXX0201",
+     "kind": "wallet",
+     "provider": "Easypaisa",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 6,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R026",
+      "R027",
+      "R028",
+      "R029",
+      "R031",
+      "R033"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0333XXX0201 (Easypaisa) appears in 6 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "easypaisa-unblock[.]online",
+     "kind": "url",
+     "provider": "",
+     "relation_type": "shared_url",
+     "weight": 0.8,
+     "supporting_reports": 5,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R026",
+      "R027",
+      "R029",
+      "R031",
+      "R033"
+     ],
+     "strength": "Moderate",
+     "explanation": "Defanged URL easypaisa-unblock[.]online appears in 5 independent report(s) across 2 campaign(s)."
+    },
+    {
+     "indicator": "camp2",
+     "kind": "campaign",
+     "provider": "",
+     "relation_type": "script_similarity",
+     "weight": 0.35,
+     "supporting_reports": 6,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R026",
+      "R028",
+      "R029",
+      "R030",
+      "R032",
+      "R033"
+     ],
+     "strength": "Weak",
+     "explanation": "Campaign camp2 shares a specific script across 2 wallets in 6 reports (supporting lead only)."
+    },
+    {
+     "indicator": "0309XXX0020",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 2,
+     "report_ids": [
+      "R027",
+      "R032"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0309XXX0020 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0314XXX0023",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R026",
+      "R030"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0314XXX0023 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0340XXX0021",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 3,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R028",
+      "R029",
+      "R033"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0340XXX0021 appears in 3 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 8 independent report(s) across 2 scam campaign(s).",
+    "2 shared wallet indicator(s) anchor cash-out links (strongest: 0333XXX0201 in 6 reports across 2 campaign(s)).",
+    "1 shared phishing domain(s) corroborate infrastructure overlap.",
+    "2 hard indicator(s) bridge multiple scam campaigns.",
+    "1 specific campaign script(s) provide secondary corroboration.",
+    "3 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB02",
+      "name": "Fear of blocked account (wallet-block call)"
+     }
+    ],
+    "Harvest": [
+     {
+      "id": "PK-HV01",
+      "name": "OTP request"
+     },
+     {
+      "id": "PK-HV02",
+      "name": "Wallet PIN request"
+     },
+     {
+      "id": "PK-HV03",
+      "name": "CNIC request"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "account_block_fear"
+    ],
+    "infrastructure": {
+     "wallets": 2,
+     "phones": 4,
+     "urls": 1
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  },
+  {
+   "ring_id": "RING-12",
+   "wallets": [
+    "03025550491"
+   ],
+   "urls": [],
+   "phones": [
+    "03375550537",
+    "03455550538"
+   ],
+   "campaigns": [
+    "camp27"
+   ],
+   "report_ids": [
+    "R167",
+    "R168",
+    "R169",
+    "R170"
+   ],
+   "reports": 4,
+   "evidence_strength": "Moderate",
+   "evidence_score": 4.4,
+   "evidence_breakdown": {
+    "independent_reports": 4,
+    "campaigns_linked": 1,
+    "shared_wallet_links": 1,
+    "shared_url_links": 0,
+    "script_similarity_links": 0,
+    "shared_phone_links": 2,
+    "cross_campaign_bridges": 0,
+    "weights": {
+     "shared_wallet": 1.0,
+     "shared_url": 0.8,
+     "script_similarity": 0.35,
+     "shared_phone": 0.2
+    }
+   },
+   "relationships": [
+    {
+     "indicator": "0302XXX0491",
+     "kind": "wallet",
+     "provider": "JazzCash",
+     "relation_type": "shared_wallet",
+     "weight": 1.0,
+     "supporting_reports": 4,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R167",
+      "R168",
+      "R169",
+      "R170"
+     ],
+     "strength": "Strong",
+     "explanation": "Masked wallet 0302XXX0491 (JazzCash) appears in 4 independent report(s) across 1 campaign(s)."
+    },
+    {
+     "indicator": "0337XXX0537",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R168",
+      "R170"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0337XXX0537 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    },
+    {
+     "indicator": "0345XXX0538",
+     "kind": "phone",
+     "provider": "",
+     "relation_type": "shared_phone",
+     "weight": 0.2,
+     "supporting_reports": 2,
+     "supporting_campaigns": 1,
+     "report_ids": [
+      "R167",
+      "R169"
+     ],
+     "strength": "Weak (corroborating only)",
+     "explanation": "Masked phone 0345XXX0538 appears in 2 reports within this ring (disposable SIM indicator; corroborating only, never sufficient alone)."
+    }
+   ],
+   "evidence_explanations": [
+    "Supported by 4 independent report(s) across 1 scam campaign(s).",
+    "1 shared wallet indicator(s) anchor cash-out links (strongest: 0302XXX0491 in 4 reports across 1 campaign(s)).",
+    "2 contact phone number(s) repeat inside this ring (weak/disposable SIM signal only).",
+    "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership."
+   ],
+   "lead_disclaimer": "Investigative lead only: shared indicators suggest operational overlap and are not proof of guilt or legal ownership.",
+   "ttps": {
+    "Pretext": [
+     {
+      "id": "PK-PT01",
+      "name": "Wallet company impersonation (JazzCash/Easypaisa)"
+     }
+    ],
+    "Contact": [
+     {
+      "id": "PK-CT01",
+      "name": "Unsolicited SMS / WhatsApp / call from disposable SIM"
+     }
+    ],
+    "Trust-building": [
+     {
+      "id": "PK-TB02",
+      "name": "Fear of blocked account (wallet-block call)"
+     }
+    ],
+    "Cash-out": [
+     {
+      "id": "PK-CO01",
+      "name": "Advance 'processing/registration fee' to mule wallet"
+     },
+     {
+      "id": "PK-CO02",
+      "name": "Funds moved wallet to wallet (mule accounts)"
+     }
+    ]
+   },
+   "diamond": {
+    "adversary": "Unknown scam group (investigative lead only, not proof of guilt)",
+    "capability": [
+     "account_block_fear"
+    ],
+    "infrastructure": {
+     "wallets": 1,
+     "phones": 2,
+     "urls": 0
+    },
+    "victim": "Mobile-wallet users in Pakistan"
+   }
+  }
+ ]
+}

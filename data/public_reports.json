@@ -1,0 +1,23 @@
+[
+ {
+  "id": "PUB001",
+  "text": "PTA ne shehriyon ko khabardar kiya hai ke wallet block hone ki jali calls par OTP aur PIN kisi ko na dein.",
+  "source": "public:sample_advisory.txt",
+  "date": "2026-12-19",
+  "_truth": "public"
+ },
+ {
+  "id": "PUB002",
+  "text": "Scam calls mein JazzCash aur Easypaisa ka naam istemal hota hai.",
+  "source": "public:sample_advisory.txt",
+  "date": "2026-12-19",
+  "_truth": "public"
+ },
+ {
+  "id": "PUB003",
+  "text": "BISP ke naam par registration fee maangna fraud hai.",
+  "source": "public:sample_advisory.txt",
+  "date": "2026-12-19",
+  "_truth": "public"
+ }
+]

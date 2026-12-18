@@ -1,0 +1,1507 @@
+[
+ {
+  "id": "R010",
+  "text": "Mubarak ho! Aap ka JazzCash lucky draw mein 50,000 ka inaam nikla hai. Inaam hasil karne ke liye processing fee 3000 0301-5550103 par bhejein. Rabta: 0310-5550006",
+  "source": "call_transcript",
+  "date": "2026-11-22",
+  "_truth": "A"
+ },
+ {
+  "id": "R004",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 75,000 is ready. Send processing fee Rs 2500 to Easypaisa 0345-5550102. Call 0308-5550003",
+  "source": "whatsapp",
+  "date": "2026-11-08",
+  "_truth": "A"
+ },
+ {
+  "id": "R017",
+  "text": "Benazir Income Support: aap ki raqam 1 lakh tayyar hai. CNIC aur OTP bataein, fee 3000 0300-5550101 (JazzCash) mein jama karwaein. Call 0311-5550012 Link: hxxps://bisp-payment[.]site/removed",
+  "source": "sms",
+  "date": "2026-11-05",
+  "_truth": "B"
+ },
+ {
+  "id": "R034",
+  "text": "PTA ki taraf se aap ki SIM 24 ghante mein block ho jayegi. Verify karne ke liye CNIC bhejein 0307-5550030 Link: www.verify-303.info",
+  "source": "sms",
+  "date": "2026-11-15",
+  "_truth": "noise"
+ },
+ {
+  "id": "R031",
+  "text": "Aap ka Easypaisa account block hone wala hai. Fori 0310-5550022 par call karein aur apna PIN aur OTP bataein. Verification fee 2500 Easypaisa 0333-5550201 Link: hxxps://easypaisa-unblock[.]online/removed",
+  "source": "sms",
+  "date": "2026-11-23",
+  "_truth": "C"
+ },
+ {
+  "id": "R014",
+  "text": "Aap ka JazzCash inaam 75,000 nikla hai. Apna OTP code bata dein aur 3000 fee JazzCash 0300-5550101 par transfer karein. Number 0340-5550002 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "whatsapp",
+  "date": "2026-11-28",
+  "_truth": "A"
+ },
+ {
+  "id": "R008",
+  "text": "Lucky draw mein aap ki lottery lag gayi hai 25,000 ki. Fee 3000 0300-5550101 (JazzCash) par bhejein, phir inaam milega. Call 0310-5550006 Link: hxxps://jc-luckydraw[.]top/removed",
+  "source": "whatsapp",
+  "date": "2026-11-20",
+  "_truth": "A"
+ },
+ {
+  "id": "R007",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 1 lakh is ready. Send processing fee Rs 2500 to JazzCash 0300-5550101. Call 0305-5550004 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "sms",
+  "date": "2026-11-22",
+  "_truth": "A"
+ },
+ {
+  "id": "R003",
+  "text": "Lucky draw mein aap ki lottery lag gayi hai 50,000 ki. Fee 1500 0300-5550101 (JazzCash) par bhejein, phir inaam milega. Call 0305-5550004 Link: hxxps://jc-luckydraw[.]top/removed",
+  "source": "call_transcript",
+  "date": "2026-11-18",
+  "_truth": "A"
+ },
+ {
+  "id": "R009",
+  "text": "Lucky draw mein aap ki lottery lag gayi hai 75,000 ki. Fee 2000 0345-5550102 (Easypaisa) par bhejein, phir inaam milega. Call 0332-5550001",
+  "source": "whatsapp",
+  "date": "2026-11-16",
+  "_truth": "A"
+ },
+ {
+  "id": "R002",
+  "text": "Lucky draw mein aap ki lottery lag gayi hai 1 lakh ki. Fee 3000 0300-5550101 (JazzCash) par bhejein, phir inaam milega. Call 0332-5550001 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "call_transcript",
+  "date": "2026-11-23",
+  "_truth": "A"
+ },
+ {
+  "id": "R032",
+  "text": "Easypaisa alert: account suspend ho jayega. Apna CNIC aur OTP code 0309-5550020 par share karein. Unblock fee 3000 JazzCash 0312-5550202",
+  "source": "sms",
+  "date": "2026-11-04",
+  "_truth": "C"
+ },
+ {
+  "id": "R038",
+  "text": "Aap ka NADRA data update nahi hua. CNIC aur PIN bhejein 0316-5550034",
+  "source": "sms",
+  "date": "2026-11-15",
+  "_truth": "noise"
+ },
+ {
+  "id": "R013",
+  "text": "JazzCash lucky draw: aap ne 1 lakh jeete hain. Code verify karne ke liye 0305-5550004 par call karein aur 2500 Easypaisa account 0345-5550102 mein bhej dein.",
+  "source": "whatsapp",
+  "date": "2026-11-03",
+  "_truth": "A"
+ },
+ {
+  "id": "R025",
+  "text": "Benazir Income Support: aap ki raqam 75,000 tayyar hai. CNIC aur OTP bataein, fee 2500 0345-5550102 (Easypaisa) mein jama karwaein. Call 0311-5550012 Link: hxxps://bisp-payment[.]site/removed",
+  "source": "sms",
+  "date": "2026-11-05",
+  "_truth": "B"
+ },
+ {
+  "id": "R029",
+  "text": "Your Easypaisa account will be blocked today. Call 0340-5550021 and share OTP. Pay Rs 1500 unblock fee to Easypaisa 0333-5550201 Link: hxxps://easypaisa-unblock[.]online/removed",
+  "source": "sms",
+  "date": "2026-11-27",
+  "_truth": "C"
+ },
+ {
+  "id": "R027",
+  "text": "Aap ka Easypaisa account block hone wala hai. Fori 0309-5550020 par call karein aur apna PIN aur OTP bataein. Verification fee 1500 Easypaisa 0333-5550201 Link: hxxps://easypaisa-unblock[.]online/removed",
+  "source": "call_transcript",
+  "date": "2026-11-10",
+  "_truth": "C"
+ },
+ {
+  "id": "R018",
+  "text": "BISP Kafalat payment 25,000 approve ho gayi. Charges 3000 Easypaisa account 0345-5550102 par bhejein warna payment cancel. 0341-5550011 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "call_transcript",
+  "date": "2026-11-28",
+  "_truth": "B"
+ },
+ {
+  "id": "R024",
+  "text": "Benazir Income Support: aap ki raqam 25,000 tayyar hai. CNIC aur OTP bataein, fee 3000 0301-5550103 (JazzCash) mein jama karwaein. Call 0340-5550013 Link: hxxps://bisp-payment[.]site/removed",
+  "source": "sms",
+  "date": "2026-11-04",
+  "_truth": "B"
+ },
+ {
+  "id": "R012",
+  "text": "Lucky draw mein aap ki lottery lag gayi hai 50,000 ki. Fee 2500 0300-5550101 (JazzCash) par bhejein, phir inaam milega. Call 0332-5550001 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "sms",
+  "date": "2026-11-25",
+  "_truth": "A"
+ },
+ {
+  "id": "R016",
+  "text": "BISP ki taraf se aap ka 1 lakh ka imdad payment manzoor hua hai. Registration fee 1500 JazzCash 0300-5550101 par bhejein. Rabta 0341-5550011 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "call_transcript",
+  "date": "2026-11-08",
+  "_truth": "B"
+ },
+ {
+  "id": "R023",
+  "text": "BISP ki taraf se aap ka 50,000 ka imdad payment manzoor hua hai. Registration fee 1500 JazzCash 0301-5550103 par bhejein. Rabta 0303-5550014 Link: hxxps://bisp-payment[.]site/removed",
+  "source": "whatsapp",
+  "date": "2026-11-05",
+  "_truth": "B"
+ },
+ {
+  "id": "R020",
+  "text": "Benazir Income Support: aap ki raqam 50,000 tayyar hai. CNIC aur OTP bataein, fee 2500 0345-5550102 (Easypaisa) mein jama karwaein. Call 0340-5550013 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "sms",
+  "date": "2026-11-07",
+  "_truth": "B"
+ },
+ {
+  "id": "R028",
+  "text": "Your Easypaisa account will be blocked today. Call 0340-5550021 and share OTP. Pay Rs 3000 unblock fee to Easypaisa 0333-5550201",
+  "source": "whatsapp",
+  "date": "2026-11-25",
+  "_truth": "C"
+ },
+ {
+  "id": "R021",
+  "text": "BISP ki taraf se aap ka 75,000 ka imdad payment manzoor hua hai. Registration fee 1500 JazzCash 0300-5550101 par bhejein. Rabta 0306-5550010 Link: hxxps://bisp-payment[.]site/removed",
+  "source": "whatsapp",
+  "date": "2026-11-20",
+  "_truth": "B"
+ },
+ {
+  "id": "R015",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 75,000 is ready. Send processing fee Rs 3000 to JazzCash 0301-5550103. Call 0310-5550006 Link: hxxps://jazzcash-inaam[.]xyz/removed",
+  "source": "whatsapp",
+  "date": "2026-11-08",
+  "_truth": "A"
+ },
+ {
+  "id": "R019",
+  "text": "BISP Kafalat payment 50,000 approve ho gayi. Charges 2500 JazzCash account 0301-5550103 par bhejein warna payment cancel. 0303-5550014 Link: hxxps://bisp-payment[.]site/removed",
+  "source": "whatsapp",
+  "date": "2026-11-13",
+  "_truth": "B"
+ },
+ {
+  "id": "R035",
+  "text": "Bank officer bol raha hoon. Aap ke card par shubha activity hai. OTP bataein. Call 0331-5550031",
+  "source": "sms",
+  "date": "2026-11-15",
+  "_truth": "noise"
+ },
+ {
+  "id": "R001",
+  "text": "JazzCash lucky draw: aap ne 50,000 jeete hain. Code verify karne ke liye 0308-5550005 par call karein aur 3000 Easypaisa account 0345-5550102 mein bhej dein. Link: hxxps://jc-luckydraw[.]top/removed",
+  "source": "call_transcript",
+  "date": "2026-11-06",
+  "_truth": "A"
+ },
+ {
+  "id": "R005",
+  "text": "JazzCash lucky draw: aap ne 50,000 jeete hain. Code verify karne ke liye 0308-5550005 par call karein aur 3000 JazzCash account 0300-5550101 mein bhej dein.",
+  "source": "whatsapp",
+  "date": "2026-11-11",
+  "_truth": "A"
+ },
+ {
+  "id": "R033",
+  "text": "Easypaisa alert: account suspend ho jayega. Apna CNIC aur OTP code 0340-5550021 par share karein. Unblock fee 3000 Easypaisa 0333-5550201 Link: hxxps://easypaisa-unblock[.]online/removed",
+  "source": "whatsapp",
+  "date": "2026-11-20",
+  "_truth": "C"
+ },
+ {
+  "id": "R011",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 75,000 is ready. Send processing fee Rs 3000 to Easypaisa 0345-5550102. Call 0332-5550001",
+  "source": "whatsapp",
+  "date": "2026-11-12",
+  "_truth": "A"
+ },
+ {
+  "id": "R037",
+  "text": "Army welfare scheme se aap ka inaam nikla hai. Fee 2000 JazzCash 0303-5550304. Call 0317-5550033 Link: www.verify-115.info",
+  "source": "sms",
+  "date": "2026-11-15",
+  "_truth": "noise"
+ },
+ {
+  "id": "R036",
+  "text": "Ghar baithe job offer: rozana 5000 kamayein. Registration fee 1500 Easypaisa 0346-5550303 par bhejein. 0306-5550032 Link: www.verify-189.info",
+  "source": "sms",
+  "date": "2026-11-15",
+  "_truth": "noise"
+ },
+ {
+  "id": "R030",
+  "text": "Your Easypaisa account will be blocked today. Call 0314-5550023 and share OTP. Pay Rs 1500 unblock fee to JazzCash 0312-5550202",
+  "source": "whatsapp",
+  "date": "2026-11-24",
+  "_truth": "C"
+ },
+ {
+  "id": "R026",
+  "text": "Your Easypaisa account will be blocked today. Call 0314-5550023 and share OTP. Pay Rs 3000 unblock fee to Easypaisa 0333-5550201 Link: hxxps://easypaisa-unblock[.]online/removed",
+  "source": "call_transcript",
+  "date": "2026-11-06",
+  "_truth": "C"
+ },
+ {
+  "id": "R006",
+  "text": "Aap ka JazzCash inaam 25,000 nikla hai. Apna OTP code bata dein aur 2000 fee JazzCash 0301-5550103 par transfer karein. Number 0332-5550001 Link: hxxps://jc-luckydraw[.]top/removed",
+  "source": "call_transcript",
+  "date": "2026-11-14",
+  "_truth": "A"
+ },
+ {
+  "id": "R022",
+  "text": "BISP ki taraf se aap ka 50,000 ka imdad payment manzoor hua hai. Registration fee 1500 JazzCash 0300-5550101 par bhejein. Rabta 0303-5550014",
+  "source": "sms",
+  "date": "2026-11-12",
+  "_truth": "B"
+ },
+ {
+  "id": "R039",
+  "text": "Online typing job offer! Roz ke 50,000 kamayein, training ke liye fee 1500 0304-5550402 (JazzCash) par bhejein. Call 0332-5550504 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "sms",
+  "date": "2026-11-21",
+  "_truth": "D"
+ },
+ {
+  "id": "R040",
+  "text": "Online typing job offer! Roz ke 50,000 kamayein, training ke liye fee 2500 0304-5550402 (JazzCash) par bhejein. Call 0336-5550502",
+  "source": "sms",
+  "date": "2026-11-14",
+  "_truth": "D"
+ },
+ {
+  "id": "R041",
+  "text": "YouTube videos like karein aur 1 lakh kamayein. Account activate karne ki fee 1500 JazzCash 0304-5550402 par jama karwaein. WhatsApp number 0336-5550502 Link: hxxps://ghar-job[.]site/removed",
+  "source": "call_transcript",
+  "date": "2026-11-11",
+  "_truth": "D"
+ },
+ {
+  "id": "R042",
+  "text": "YouTube videos like karein aur 50,000 kamayein. Account activate karne ki fee 2500 JazzCash 0304-5550402 par jama karwaein. WhatsApp number 0309-5550501",
+  "source": "call_transcript",
+  "date": "2026-11-27",
+  "_truth": "D"
+ },
+ {
+  "id": "R043",
+  "text": "Ghar baithe job offer: rozana 1 lakh kamayein. Registration fee 3000 Easypaisa 0346-5550401 par bhejein. Rabta: 0332-5550504 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "sms",
+  "date": "2026-12-07",
+  "_truth": "D"
+ },
+ {
+  "id": "R044",
+  "text": "Ghar baithe job offer: rozana 25,000 kamayein. Registration fee 3000 JazzCash 0304-5550402 par bhejein. Rabta: 0332-5550504 Link: hxxps://ghar-job[.]site/removed",
+  "source": "whatsapp",
+  "date": "2026-11-15",
+  "_truth": "D"
+ },
+ {
+  "id": "R045",
+  "text": "YouTube videos like karein aur 1 lakh kamayein. Account activate karne ki fee 3000 JazzCash 0304-5550402 par jama karwaein. WhatsApp number 0309-5550501 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "call_transcript",
+  "date": "2026-11-28",
+  "_truth": "D"
+ },
+ {
+  "id": "R046",
+  "text": "Online typing job offer! Roz ke 1 lakh kamayein, training ke liye fee 2000 0346-5550401 (Easypaisa) par bhejein. Call 0348-5550503 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "sms",
+  "date": "2026-12-10",
+  "_truth": "D"
+ },
+ {
+  "id": "R047",
+  "text": "Ghar baithe job offer: rozana 1 lakh kamayein. Registration fee 1500 JazzCash 0304-5550402 par bhejein. Rabta: 0331-5550500",
+  "source": "call_transcript",
+  "date": "2026-12-05",
+  "_truth": "D"
+ },
+ {
+  "id": "R048",
+  "text": "YouTube videos like karein aur 50,000 kamayein. Account activate karne ki fee 3000 JazzCash 0304-5550402 par jama karwaein. WhatsApp number 0331-5550500",
+  "source": "whatsapp",
+  "date": "2026-11-12",
+  "_truth": "D"
+ },
+ {
+  "id": "R049",
+  "text": "Ghar baithe job offer: rozana 50,000 kamayein. Registration fee 3000 Easypaisa 0346-5550401 par bhejein. Rabta: 0348-5550503 Link: hxxps://ghar-job[.]site/removed",
+  "source": "whatsapp",
+  "date": "2026-12-10",
+  "_truth": "D"
+ },
+ {
+  "id": "R050",
+  "text": "Ghar baithe job offer: rozana 1 lakh kamayein. Registration fee 1500 Easypaisa 0346-5550401 par bhejein. Rabta: 0336-5550502 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "sms",
+  "date": "2026-11-22",
+  "_truth": "D"
+ },
+ {
+  "id": "R051",
+  "text": "YouTube videos like karein aur 75,000 kamayein. Account activate karne ki fee 1500 JazzCash 0304-5550402 par jama karwaein. WhatsApp number 0332-5550504",
+  "source": "whatsapp",
+  "date": "2026-12-07",
+  "_truth": "D"
+ },
+ {
+  "id": "R052",
+  "text": "YouTube videos like karein aur 25,000 kamayein. Account activate karne ki fee 2500 Easypaisa 0346-5550401 par jama karwaein. WhatsApp number 0348-5550503 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "whatsapp",
+  "date": "2026-11-13",
+  "_truth": "D"
+ },
+ {
+  "id": "R053",
+  "text": "YouTube videos like karein aur 1 lakh kamayein. Account activate karne ki fee 3000 Easypaisa 0346-5550401 par jama karwaein. WhatsApp number 0332-5550504",
+  "source": "whatsapp",
+  "date": "2026-11-15",
+  "_truth": "D"
+ },
+ {
+  "id": "R054",
+  "text": "YouTube videos like karein aur 50,000 kamayein. Account activate karne ki fee 3000 Easypaisa 0346-5550401 par jama karwaein. WhatsApp number 0332-5550504",
+  "source": "sms",
+  "date": "2026-11-24",
+  "_truth": "D"
+ },
+ {
+  "id": "R055",
+  "text": "Online typing job offer! Roz ke 25,000 kamayein, training ke liye fee 2000 0304-5550402 (JazzCash) par bhejein. Call 0336-5550502 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "call_transcript",
+  "date": "2026-11-24",
+  "_truth": "D"
+ },
+ {
+  "id": "R056",
+  "text": "YouTube videos like karein aur 50,000 kamayein. Account activate karne ki fee 1500 Easypaisa 0346-5550401 par jama karwaein. WhatsApp number 0348-5550503",
+  "source": "sms",
+  "date": "2026-12-04",
+  "_truth": "D"
+ },
+ {
+  "id": "R057",
+  "text": "Online typing job offer! Roz ke 1 lakh kamayein, training ke liye fee 3000 0304-5550402 (JazzCash) par bhejein. Call 0336-5550502",
+  "source": "sms",
+  "date": "2026-12-05",
+  "_truth": "D"
+ },
+ {
+  "id": "R058",
+  "text": "Online typing job offer! Roz ke 75,000 kamayein, training ke liye fee 2000 0346-5550401 (Easypaisa) par bhejein. Call 0348-5550503",
+  "source": "whatsapp",
+  "date": "2026-11-23",
+  "_truth": "D"
+ },
+ {
+  "id": "R059",
+  "text": "Online typing job offer! Roz ke 25,000 kamayein, training ke liye fee 3000 0304-5550402 (JazzCash) par bhejein. Call 0336-5550502 Link: hxxps://easy-kamai[.]online/removed",
+  "source": "whatsapp",
+  "date": "2026-11-29",
+  "_truth": "D"
+ },
+ {
+  "id": "R060",
+  "text": "YouTube videos like karein aur 25,000 kamayein. Account activate karne ki fee 2000 JazzCash 0304-5550402 par jama karwaein. WhatsApp number 0348-5550503 Link: hxxps://ghar-job[.]site/removed",
+  "source": "sms",
+  "date": "2026-12-09",
+  "_truth": "D"
+ },
+ {
+  "id": "R061",
+  "text": "Aap ka parcel customs mein ruka hua hai. Clearance charges 2000 JazzCash 0302-5550411 par bhejein warna parcel wapis ho jayega. Call 0340-5550508",
+  "source": "whatsapp",
+  "date": "2026-12-08",
+  "_truth": "E"
+ },
+ {
+  "id": "R062",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 2000 to JazzCash 0305-5550412 today. Contact 0341-5550506",
+  "source": "whatsapp",
+  "date": "2026-11-19",
+  "_truth": "E"
+ },
+ {
+  "id": "R063",
+  "text": "Courier service: address ghalat hone ki wajah se delivery ruk gayi. Dobara delivery fee 2000 0343-5550413 (Easypaisa) par transfer karein. Rabta 0304-5550509",
+  "source": "call_transcript",
+  "date": "2026-12-02",
+  "_truth": "E"
+ },
+ {
+  "id": "R064",
+  "text": "Aap ka parcel customs mein ruka hua hai. Clearance charges 1500 JazzCash 0302-5550411 par bhejein warna parcel wapis ho jayega. Call 0331-5550505 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "call_transcript",
+  "date": "2026-12-02",
+  "_truth": "E"
+ },
+ {
+  "id": "R065",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 2000 to JazzCash 0305-5550412 today. Contact 0331-5550505",
+  "source": "call_transcript",
+  "date": "2026-11-22",
+  "_truth": "E"
+ },
+ {
+  "id": "R066",
+  "text": "Aap ka parcel customs mein ruka hua hai. Clearance charges 3000 JazzCash 0305-5550412 par bhejein warna parcel wapis ho jayega. Call 0331-5550505 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "sms",
+  "date": "2026-11-16",
+  "_truth": "E"
+ },
+ {
+  "id": "R067",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 2500 to JazzCash 0305-5550412 today. Contact 0339-5550507 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "call_transcript",
+  "date": "2026-11-26",
+  "_truth": "E"
+ },
+ {
+  "id": "R068",
+  "text": "Courier service: address ghalat hone ki wajah se delivery ruk gayi. Dobara delivery fee 1500 0343-5550413 (Easypaisa) par transfer karein. Rabta 0339-5550507 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "sms",
+  "date": "2026-11-30",
+  "_truth": "E"
+ },
+ {
+  "id": "R069",
+  "text": "Courier service: address ghalat hone ki wajah se delivery ruk gayi. Dobara delivery fee 1500 0305-5550412 (JazzCash) par transfer karein. Rabta 0341-5550506 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "sms",
+  "date": "2026-11-28",
+  "_truth": "E"
+ },
+ {
+  "id": "R070",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 2500 to JazzCash 0305-5550412 today. Contact 0341-5550506 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "whatsapp",
+  "date": "2026-11-14",
+  "_truth": "E"
+ },
+ {
+  "id": "R071",
+  "text": "Aap ka parcel customs mein ruka hua hai. Clearance charges 2500 JazzCash 0305-5550412 par bhejein warna parcel wapis ho jayega. Call 0341-5550506 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "call_transcript",
+  "date": "2026-11-20",
+  "_truth": "E"
+ },
+ {
+  "id": "R072",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 1500 to JazzCash 0302-5550411 today. Contact 0340-5550508",
+  "source": "call_transcript",
+  "date": "2026-11-28",
+  "_truth": "E"
+ },
+ {
+  "id": "R073",
+  "text": "Aap ka parcel customs mein ruka hua hai. Clearance charges 2000 JazzCash 0305-5550412 par bhejein warna parcel wapis ho jayega. Call 0340-5550508",
+  "source": "whatsapp",
+  "date": "2026-12-07",
+  "_truth": "E"
+ },
+ {
+  "id": "R074",
+  "text": "Aap ka parcel customs mein ruka hua hai. Clearance charges 2500 Easypaisa 0343-5550413 par bhejein warna parcel wapis ho jayega. Call 0339-5550507",
+  "source": "call_transcript",
+  "date": "2026-11-14",
+  "_truth": "E"
+ },
+ {
+  "id": "R075",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 1500 to Easypaisa 0343-5550413 today. Contact 0341-5550506",
+  "source": "sms",
+  "date": "2026-12-04",
+  "_truth": "E"
+ },
+ {
+  "id": "R076",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 2000 to Easypaisa 0343-5550413 today. Contact 0331-5550505 Link: hxxps://parcel-tracking[.]top/removed",
+  "source": "call_transcript",
+  "date": "2026-12-07",
+  "_truth": "E"
+ },
+ {
+  "id": "R077",
+  "text": "Aap ka parcel customs mein ruka hua hai. Clearance charges 1500 JazzCash 0305-5550412 par bhejein warna parcel wapis ho jayega. Call 0304-5550509",
+  "source": "whatsapp",
+  "date": "2026-12-08",
+  "_truth": "E"
+ },
+ {
+  "id": "R078",
+  "text": "Courier service: address ghalat hone ki wajah se delivery ruk gayi. Dobara delivery fee 2500 0305-5550412 (JazzCash) par transfer karein. Rabta 0340-5550508",
+  "source": "call_transcript",
+  "date": "2026-12-08",
+  "_truth": "E"
+ },
+ {
+  "id": "R079",
+  "text": "Your parcel from UK is held by customs. Pay clearance charges Rs 1500 to JazzCash 0305-5550412 today. Contact 0304-5550509",
+  "source": "call_transcript",
+  "date": "2026-11-22",
+  "_truth": "E"
+ },
+ {
+  "id": "R080",
+  "text": "Asaan qarza scheme: 75,000 ka loan manzoor ho gaya hai. File processing fee 2000 Easypaisa 0347-5550421 par bhejein. Call 0334-5550512 Link: hxxps://fori-loan[.]click/removed",
+  "source": "call_transcript",
+  "date": "2026-11-11",
+  "_truth": "F"
+ },
+ {
+  "id": "R081",
+  "text": "Loan app warning: qist jama nahi hui. Foran 1500 charges Easypaisa 0347-5550421 par bhejein warna contacts ko message jayega. 0311-5550511",
+  "source": "whatsapp",
+  "date": "2026-11-06",
+  "_truth": "F"
+ },
+ {
+  "id": "R082",
+  "text": "Mubarak, aap ka personal loan 50,000 approve hua. Insurance fee 2500 0347-5550421 (Easypaisa) par bhejein, raqam aaj hi milegi. Rabta 0311-5550510 Link: hxxps://fori-loan[.]click/removed",
+  "source": "sms",
+  "date": "2026-11-09",
+  "_truth": "F"
+ },
+ {
+  "id": "R083",
+  "text": "Asaan qarza scheme: 50,000 ka loan manzoor ho gaya hai. File processing fee 3000 Easypaisa 0347-5550421 par bhejein. Call 0309-5550513 Link: hxxps://fori-loan[.]click/removed",
+  "source": "sms",
+  "date": "2026-11-07",
+  "_truth": "F"
+ },
+ {
+  "id": "R084",
+  "text": "Mubarak, aap ka personal loan 50,000 approve hua. Insurance fee 1500 0341-5550422 (Easypaisa) par bhejein, raqam aaj hi milegi. Rabta 0311-5550511 Link: hxxps://asaan-qarza[.]info/removed",
+  "source": "sms",
+  "date": "2026-12-05",
+  "_truth": "F"
+ },
+ {
+  "id": "R085",
+  "text": "Loan app warning: qist jama nahi hui. Foran 2500 charges Easypaisa 0347-5550421 par bhejein warna contacts ko message jayega. 0311-5550511",
+  "source": "call_transcript",
+  "date": "2026-11-16",
+  "_truth": "F"
+ },
+ {
+  "id": "R086",
+  "text": "Asaan qarza scheme: 25,000 ka loan manzoor ho gaya hai. File processing fee 2000 Easypaisa 0347-5550421 par bhejein. Call 0311-5550511 Link: hxxps://fori-loan[.]click/removed",
+  "source": "whatsapp",
+  "date": "2026-12-10",
+  "_truth": "F"
+ },
+ {
+  "id": "R087",
+  "text": "Loan app warning: qist jama nahi hui. Foran 3000 charges Easypaisa 0347-5550421 par bhejein warna contacts ko message jayega. 0311-5550510",
+  "source": "sms",
+  "date": "2026-11-10",
+  "_truth": "F"
+ },
+ {
+  "id": "R088",
+  "text": "Mubarak, aap ka personal loan 1 lakh approve hua. Insurance fee 1500 0341-5550422 (Easypaisa) par bhejein, raqam aaj hi milegi. Rabta 0311-5550511 Link: hxxps://asaan-qarza[.]info/removed",
+  "source": "sms",
+  "date": "2026-11-29",
+  "_truth": "F"
+ },
+ {
+  "id": "R089",
+  "text": "Loan app warning: qist jama nahi hui. Foran 2000 charges Easypaisa 0347-5550421 par bhejein warna contacts ko message jayega. 0311-5550510 Link: hxxps://asaan-qarza[.]info/removed",
+  "source": "sms",
+  "date": "2026-11-15",
+  "_truth": "F"
+ },
+ {
+  "id": "R090",
+  "text": "Loan app warning: qist jama nahi hui. Foran 2500 charges Easypaisa 0341-5550422 par bhejein warna contacts ko message jayega. 0334-5550512 Link: hxxps://fori-loan[.]click/removed",
+  "source": "whatsapp",
+  "date": "2026-11-22",
+  "_truth": "F"
+ },
+ {
+  "id": "R091",
+  "text": "Loan app warning: qist jama nahi hui. Foran 2500 charges Easypaisa 0341-5550422 par bhejein warna contacts ko message jayega. 0311-5550510 Link: hxxps://asaan-qarza[.]info/removed",
+  "source": "sms",
+  "date": "2026-11-12",
+  "_truth": "F"
+ },
+ {
+  "id": "R092",
+  "text": "Loan app warning: qist jama nahi hui. Foran 2000 charges Easypaisa 0341-5550422 par bhejein warna contacts ko message jayega. 0334-5550512",
+  "source": "call_transcript",
+  "date": "2026-11-08",
+  "_truth": "F"
+ },
+ {
+  "id": "R093",
+  "text": "Mubarak, aap ka personal loan 1 lakh approve hua. Insurance fee 3000 0341-5550422 (Easypaisa) par bhejein, raqam aaj hi milegi. Rabta 0309-5550513",
+  "source": "sms",
+  "date": "2026-11-15",
+  "_truth": "F"
+ },
+ {
+  "id": "R094",
+  "text": "Loan app warning: qist jama nahi hui. Foran 1500 charges Easypaisa 0341-5550422 par bhejein warna contacts ko message jayega. 0311-5550510",
+  "source": "whatsapp",
+  "date": "2026-11-23",
+  "_truth": "F"
+ },
+ {
+  "id": "R095",
+  "text": "Mubarak, aap ka personal loan 25,000 approve hua. Insurance fee 2000 0341-5550422 (Easypaisa) par bhejein, raqam aaj hi milegi. Rabta 0309-5550513",
+  "source": "sms",
+  "date": "2026-11-11",
+  "_truth": "F"
+ },
+ {
+  "id": "R096",
+  "text": "Asaan qarza scheme: 50,000 ka loan manzoor ho gaya hai. File processing fee 1500 Easypaisa 0347-5550421 par bhejein. Call 0334-5550512 Link: hxxps://asaan-qarza[.]info/removed",
+  "source": "call_transcript",
+  "date": "2026-11-23",
+  "_truth": "F"
+ },
+ {
+  "id": "R097",
+  "text": "E-challan notice: aap ki gaari ka jurmana baqi hai. Aaj hi 3000 charges 0308-5550432 (JazzCash) par jama karwaein warna license suspend hoga. 0313-5550516 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "call_transcript",
+  "date": "2026-11-19",
+  "_truth": "G"
+ },
+ {
+  "id": "R098",
+  "text": "E-challan notice: aap ki gaari ka jurmana baqi hai. Aaj hi 2000 charges 0308-5550432 (JazzCash) par jama karwaein warna license suspend hoga. 0308-5550514 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "sms",
+  "date": "2026-11-16",
+  "_truth": "G"
+ },
+ {
+  "id": "R099",
+  "text": "FBR: aap ka tax refund 25,000 tayyar hai. Verification fee 1500 JazzCash 0308-5550432 par bhejein aur CNIC bataein. Call 0308-5550514",
+  "source": "whatsapp",
+  "date": "2026-11-28",
+  "_truth": "G"
+ },
+ {
+  "id": "R100",
+  "text": "E-challan notice: aap ki gaari ka jurmana baqi hai. Aaj hi 2500 charges 0308-5550432 (JazzCash) par jama karwaein warna license suspend hoga. 0313-5550516",
+  "source": "sms",
+  "date": "2026-11-25",
+  "_truth": "G"
+ },
+ {
+  "id": "R101",
+  "text": "FBR: aap ka tax refund 75,000 tayyar hai. Verification fee 2500 JazzCash 0307-5550431 par bhejein aur CNIC bataein. Call 0308-5550514 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "call_transcript",
+  "date": "2026-12-09",
+  "_truth": "G"
+ },
+ {
+  "id": "R102",
+  "text": "FBR: aap ka tax refund 1 lakh tayyar hai. Verification fee 1500 JazzCash 0308-5550432 par bhejein aur CNIC bataein. Call 0308-5550514 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "sms",
+  "date": "2026-11-26",
+  "_truth": "G"
+ },
+ {
+  "id": "R103",
+  "text": "FBR: aap ka tax refund 25,000 tayyar hai. Verification fee 3000 JazzCash 0308-5550432 par bhejein aur CNIC bataein. Call 0318-5550517 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "call_transcript",
+  "date": "2026-11-24",
+  "_truth": "G"
+ },
+ {
+  "id": "R104",
+  "text": "FBR: aap ka tax refund 50,000 tayyar hai. Verification fee 1500 JazzCash 0308-5550432 par bhejein aur CNIC bataein. Call 0318-5550517",
+  "source": "whatsapp",
+  "date": "2026-11-28",
+  "_truth": "G"
+ },
+ {
+  "id": "R105",
+  "text": "FBR: aap ka tax refund 25,000 tayyar hai. Verification fee 1500 JazzCash 0308-5550432 par bhejein aur CNIC bataein. Call 0334-5550515 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "call_transcript",
+  "date": "2026-11-18",
+  "_truth": "G"
+ },
+ {
+  "id": "R106",
+  "text": "FBR: aap ka tax refund 1 lakh tayyar hai. Verification fee 2500 JazzCash 0308-5550432 par bhejein aur CNIC bataein. Call 0334-5550515 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "call_transcript",
+  "date": "2026-11-21",
+  "_truth": "G"
+ },
+ {
+  "id": "R107",
+  "text": "FBR: aap ka tax refund 50,000 tayyar hai. Verification fee 1500 JazzCash 0307-5550431 par bhejein aur CNIC bataein. Call 0313-5550516 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "call_transcript",
+  "date": "2026-11-21",
+  "_truth": "G"
+ },
+ {
+  "id": "R108",
+  "text": "E-challan notice: aap ki gaari ka jurmana baqi hai. Aaj hi 1500 charges 0308-5550432 (JazzCash) par jama karwaein warna license suspend hoga. 0313-5550516 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "sms",
+  "date": "2026-11-28",
+  "_truth": "G"
+ },
+ {
+  "id": "R109",
+  "text": "FBR: aap ka tax refund 50,000 tayyar hai. Verification fee 2000 JazzCash 0307-5550431 par bhejein aur CNIC bataein. Call 0334-5550515",
+  "source": "sms",
+  "date": "2026-11-18",
+  "_truth": "G"
+ },
+ {
+  "id": "R110",
+  "text": "E-challan notice: aap ki gaari ka jurmana baqi hai. Aaj hi 2500 charges 0308-5550432 (JazzCash) par jama karwaein warna license suspend hoga. 0308-5550514",
+  "source": "call_transcript",
+  "date": "2026-12-07",
+  "_truth": "G"
+ },
+ {
+  "id": "R111",
+  "text": "FBR: aap ka tax refund 25,000 tayyar hai. Verification fee 2500 JazzCash 0307-5550431 par bhejein aur CNIC bataein. Call 0308-5550514 Link: hxxps://fbr-refund[.]live/removed",
+  "source": "whatsapp",
+  "date": "2026-12-06",
+  "_truth": "G"
+ },
+ {
+  "id": "R112",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 2500 0309-5550442 (JazzCash) par bhejein. Call 0317-5550519",
+  "source": "sms",
+  "date": "2026-11-24",
+  "_truth": "H"
+ },
+ {
+  "id": "R113",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 2500 0344-5550441 (Easypaisa) par bhejein. Call 0314-5550521",
+  "source": "sms",
+  "date": "2026-11-07",
+  "_truth": "H"
+ },
+ {
+  "id": "R114",
+  "text": "PTA warning: aap ki SIM ghair qanooni activity mein istemal hui. Officer se baat karein 0305-5550518. Case khatam karne ki fee 2500 Easypaisa 0344-5550441 par bhejein Link: hxxps://sim-verify[.]icu/removed",
+  "source": "call_transcript",
+  "date": "2026-11-09",
+  "_truth": "H"
+ },
+ {
+  "id": "R115",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 2500 0309-5550442 (JazzCash) par bhejein. Call 0305-5550518 Link: hxxps://sim-verify[.]icu/removed",
+  "source": "sms",
+  "date": "2026-11-07",
+  "_truth": "H"
+ },
+ {
+  "id": "R116",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 3000 0344-5550441 (Easypaisa) par bhejein. Call 0317-5550519 Link: hxxps://sim-verify[.]icu/removed",
+  "source": "sms",
+  "date": "2026-11-25",
+  "_truth": "H"
+ },
+ {
+  "id": "R117",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 1500 0344-5550441 (Easypaisa) par bhejein. Call 0314-5550521 Link: hxxps://sim-verify[.]icu/removed",
+  "source": "call_transcript",
+  "date": "2026-12-08",
+  "_truth": "H"
+ },
+ {
+  "id": "R118",
+  "text": "PTA warning: aap ki SIM ghair qanooni activity mein istemal hui. Officer se baat karein 0314-5550521. Case khatam karne ki fee 1500 Easypaisa 0344-5550441 par bhejein",
+  "source": "sms",
+  "date": "2026-12-01",
+  "_truth": "H"
+ },
+ {
+  "id": "R119",
+  "text": "PTA warning: aap ki SIM ghair qanooni activity mein istemal hui. Officer se baat karein 0314-5550521. Case khatam karne ki fee 2500 JazzCash 0309-5550442 par bhejein Link: hxxps://sim-verify[.]icu/removed",
+  "source": "whatsapp",
+  "date": "2026-12-09",
+  "_truth": "H"
+ },
+ {
+  "id": "R120",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 1500 0309-5550442 (JazzCash) par bhejein. Call 0331-5550520",
+  "source": "call_transcript",
+  "date": "2026-12-09",
+  "_truth": "H"
+ },
+ {
+  "id": "R121",
+  "text": "PTA warning: aap ki SIM ghair qanooni activity mein istemal hui. Officer se baat karein 0314-5550521. Case khatam karne ki fee 3000 JazzCash 0309-5550442 par bhejein Link: hxxps://sim-verify[.]icu/removed",
+  "source": "sms",
+  "date": "2026-11-23",
+  "_truth": "H"
+ },
+ {
+  "id": "R122",
+  "text": "PTA warning: aap ki SIM ghair qanooni activity mein istemal hui. Officer se baat karein 0305-5550518. Case khatam karne ki fee 3000 Easypaisa 0344-5550441 par bhejein Link: hxxps://sim-verify[.]icu/removed",
+  "source": "sms",
+  "date": "2026-11-09",
+  "_truth": "H"
+ },
+ {
+  "id": "R123",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 3000 0344-5550441 (Easypaisa) par bhejein. Call 0305-5550518 Link: hxxps://sim-verify[.]icu/removed",
+  "source": "sms",
+  "date": "2026-11-28",
+  "_truth": "H"
+ },
+ {
+  "id": "R124",
+  "text": "NADRA office: aap ka CNIC block hone wala hai. Biometric update ki fee 3000 0344-5550441 (Easypaisa) par bhejein. Call 0331-5550520 Link: hxxps://sim-verify[.]icu/removed",
+  "source": "sms",
+  "date": "2026-12-10",
+  "_truth": "H"
+ },
+ {
+  "id": "R125",
+  "text": "Hajj quota 2027: aap ka naam nikla hai. Registration fee 2500 0306-5550451 (JazzCash) par jama karwaein. Call 0348-5550523",
+  "source": "sms",
+  "date": "2026-11-23",
+  "_truth": "I"
+ },
+ {
+  "id": "R126",
+  "text": "Hajj quota 2027: aap ka naam nikla hai. Registration fee 2000 0306-5550451 (JazzCash) par jama karwaein. Call 0338-5550524",
+  "source": "sms",
+  "date": "2026-11-29",
+  "_truth": "I"
+ },
+ {
+  "id": "R127",
+  "text": "Sasta Umrah package sirf 50,000 mein. Seat pakki karne ke liye booking fee 2500 Easypaisa 0342-5550452 par bhejein. Rabta 0319-5550522",
+  "source": "call_transcript",
+  "date": "2026-11-17",
+  "_truth": "I"
+ },
+ {
+  "id": "R128",
+  "text": "Hajj quota 2027: aap ka naam nikla hai. Registration fee 2500 0342-5550452 (Easypaisa) par jama karwaein. Call 0348-5550523",
+  "source": "sms",
+  "date": "2026-11-27",
+  "_truth": "I"
+ },
+ {
+  "id": "R129",
+  "text": "Sasta Umrah package sirf 75,000 mein. Seat pakki karne ke liye booking fee 3000 Easypaisa 0342-5550452 par bhejein. Rabta 0348-5550523 Link: hxxps://umrah-package[.]shop/removed",
+  "source": "call_transcript",
+  "date": "2026-12-09",
+  "_truth": "I"
+ },
+ {
+  "id": "R130",
+  "text": "Sasta Umrah package sirf 25,000 mein. Seat pakki karne ke liye booking fee 2000 Easypaisa 0342-5550452 par bhejein. Rabta 0348-5550523",
+  "source": "call_transcript",
+  "date": "2026-12-10",
+  "_truth": "I"
+ },
+ {
+  "id": "R131",
+  "text": "Sasta Umrah package sirf 50,000 mein. Seat pakki karne ke liye booking fee 2500 JazzCash 0306-5550451 par bhejein. Rabta 0348-5550523 Link: hxxps://umrah-package[.]shop/removed",
+  "source": "sms",
+  "date": "2026-12-03",
+  "_truth": "I"
+ },
+ {
+  "id": "R132",
+  "text": "Hajj quota 2027: aap ka naam nikla hai. Registration fee 1500 0342-5550452 (Easypaisa) par jama karwaein. Call 0348-5550523 Link: hxxps://umrah-package[.]shop/removed",
+  "source": "whatsapp",
+  "date": "2026-12-07",
+  "_truth": "I"
+ },
+ {
+  "id": "R133",
+  "text": "Hajj quota 2027: aap ka naam nikla hai. Registration fee 2000 0342-5550452 (Easypaisa) par jama karwaein. Call 0319-5550522",
+  "source": "whatsapp",
+  "date": "2026-11-24",
+  "_truth": "I"
+ },
+ {
+  "id": "R134",
+  "text": "Sasta Umrah package sirf 1 lakh mein. Seat pakki karne ke liye booking fee 2500 JazzCash 0306-5550451 par bhejein. Rabta 0338-5550524",
+  "source": "call_transcript",
+  "date": "2026-12-02",
+  "_truth": "I"
+ },
+ {
+  "id": "R135",
+  "text": "Sasta Umrah package sirf 50,000 mein. Seat pakki karne ke liye booking fee 3000 Easypaisa 0342-5550452 par bhejein. Rabta 0338-5550524",
+  "source": "sms",
+  "date": "2026-11-19",
+  "_truth": "I"
+ },
+ {
+  "id": "R136",
+  "text": "Abbu main musibat mein hoon, ye mera naya number hai. Hospital ki fee 2500 Easypaisa 0349-5550461 par bhej dein, baad mein baat karta hoon. 0309-5550525",
+  "source": "whatsapp",
+  "date": "2026-12-02",
+  "_truth": "J"
+ },
+ {
+  "id": "R137",
+  "text": "Abbu main musibat mein hoon, ye mera naya number hai. Hospital ki fee 2000 Easypaisa 0349-5550461 par bhej dein, baad mein baat karta hoon. 0335-5550529",
+  "source": "call_transcript",
+  "date": "2026-12-07",
+  "_truth": "J"
+ },
+ {
+  "id": "R138",
+  "text": "Bhai accident ho gaya hai, doctor fee 3000 maang raha hai. Foran Easypaisa 0349-5550461 par bhejein. 0313-5550530",
+  "source": "call_transcript",
+  "date": "2026-12-05",
+  "_truth": "J"
+ },
+ {
+  "id": "R139",
+  "text": "Bhai accident ho gaya hai, doctor fee 2000 maang raha hai. Foran Easypaisa 0349-5550461 par bhejein. 0313-5550530",
+  "source": "sms",
+  "date": "2026-12-05",
+  "_truth": "J"
+ },
+ {
+  "id": "R140",
+  "text": "Abbu main musibat mein hoon, ye mera naya number hai. Hospital ki fee 2500 Easypaisa 0349-5550461 par bhej dein, baad mein baat karta hoon. 0319-5550526",
+  "source": "sms",
+  "date": "2026-12-08",
+  "_truth": "J"
+ },
+ {
+  "id": "R141",
+  "text": "Abbu main musibat mein hoon, ye mera naya number hai. Hospital ki fee 2000 Easypaisa 0349-5550461 par bhej dein, baad mein baat karta hoon. 0333-5550527",
+  "source": "call_transcript",
+  "date": "2026-11-25",
+  "_truth": "J"
+ },
+ {
+  "id": "R142",
+  "text": "Bhai accident ho gaya hai, doctor fee 2000 maang raha hai. Foran Easypaisa 0349-5550461 par bhejein. 0309-5550525",
+  "source": "whatsapp",
+  "date": "2026-11-29",
+  "_truth": "J"
+ },
+ {
+  "id": "R143",
+  "text": "Bhai accident ho gaya hai, doctor fee 1500 maang raha hai. Foran Easypaisa 0349-5550461 par bhejein. 0333-5550527",
+  "source": "sms",
+  "date": "2026-11-29",
+  "_truth": "J"
+ },
+ {
+  "id": "R144",
+  "text": "Bhai accident ho gaya hai, doctor fee 2000 maang raha hai. Foran Easypaisa 0349-5550461 par bhejein. 0335-5550529",
+  "source": "whatsapp",
+  "date": "2026-11-27",
+  "_truth": "J"
+ },
+ {
+  "id": "R145",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 25,000 is ready. Send processing fee Rs 2500 to JazzCash 0303-5550471. Call 0340-5550531 Link: hxxps://jazz-inaam-claim[.]online/removed",
+  "source": "whatsapp",
+  "date": "2026-12-06",
+  "_truth": "K"
+ },
+ {
+  "id": "R146",
+  "text": "JazzCash lucky draw: aap ne 75,000 jeete hain. Code verify karne ke liye 0345-5550533 par call karein aur 3000 JazzCash account 0303-5550471 mein bhej dein.",
+  "source": "call_transcript",
+  "date": "2026-12-08",
+  "_truth": "K"
+ },
+ {
+  "id": "R147",
+  "text": "JazzCash lucky draw: aap ne 1 lakh jeete hain. Code verify karne ke liye 0340-5550531 par call karein aur 3000 JazzCash account 0303-5550471 mein bhej dein. Link: hxxps://jazz-inaam-claim[.]online/removed",
+  "source": "sms",
+  "date": "2026-11-25",
+  "_truth": "K"
+ },
+ {
+  "id": "R148",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 25,000 is ready. Send processing fee Rs 2500 to JazzCash 0303-5550471. Call 0345-5550533",
+  "source": "whatsapp",
+  "date": "2026-11-18",
+  "_truth": "K"
+ },
+ {
+  "id": "R149",
+  "text": "Mubarak ho! Aap ka JazzCash lucky draw mein 50,000 ka inaam nikla hai. Inaam hasil karne ke liye processing fee 1500 0303-5550471 par bhejein. Rabta: 0345-5550533",
+  "source": "whatsapp",
+  "date": "2026-11-12",
+  "_truth": "K"
+ },
+ {
+  "id": "R150",
+  "text": "Mubarak ho! Aap ka JazzCash lucky draw mein 25,000 ka inaam nikla hai. Inaam hasil karne ke liye processing fee 3000 0303-5550471 par bhejein. Rabta: 0319-5550534 Link: hxxps://jazz-inaam-claim[.]online/removed",
+  "source": "whatsapp",
+  "date": "2026-11-21",
+  "_truth": "K"
+ },
+ {
+  "id": "R151",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 1 lakh is ready. Send processing fee Rs 1500 to JazzCash 0301-5550472. Call 0319-5550534 Link: hxxps://jazz-inaam-claim[.]online/removed",
+  "source": "sms",
+  "date": "2026-11-30",
+  "_truth": "K"
+ },
+ {
+  "id": "R152",
+  "text": "JazzCash lucky draw: aap ne 1 lakh jeete hain. Code verify karne ke liye 0345-5550533 par call karein aur 2500 JazzCash account 0303-5550471 mein bhej dein.",
+  "source": "sms",
+  "date": "2026-11-24",
+  "_truth": "K"
+ },
+ {
+  "id": "R153",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 75,000 is ready. Send processing fee Rs 3000 to JazzCash 0301-5550472. Call 0308-5550532 Link: hxxps://jazz-inaam-claim[.]online/removed",
+  "source": "whatsapp",
+  "date": "2026-11-21",
+  "_truth": "K"
+ },
+ {
+  "id": "R154",
+  "text": "Congratulations! Your JazzCash lucky draw prize of Rs 1 lakh is ready. Send processing fee Rs 2500 to JazzCash 0303-5550471. Call 0308-5550532 Link: hxxps://jazz-inaam-claim[.]online/removed",
+  "source": "sms",
+  "date": "2026-12-07",
+  "_truth": "K"
+ },
+ {
+  "id": "R155",
+  "text": "Mubarak ho! Aap ka JazzCash lucky draw mein 1 lakh ka inaam nikla hai. Inaam hasil karne ke liye processing fee 3000 0303-5550471 par bhejein. Rabta: 0319-5550534",
+  "source": "whatsapp",
+  "date": "2026-11-15",
+  "_truth": "K"
+ },
+ {
+  "id": "R156",
+  "text": "JazzCash lucky draw: aap ne 75,000 jeete hain. Code verify karne ke liye 0345-5550533 par call karein aur 2500 JazzCash account 0301-5550472 mein bhej dein. Link: hxxps://jazz-inaam-claim[.]online/removed",
+  "source": "sms",
+  "date": "2026-11-27",
+  "_truth": "K"
+ },
+ {
+  "id": "R157",
+  "text": "Crypto investment: 25,000 lagayein aur 7 din mein double paayein. Account opening fee 1500 JazzCash 0300-5550482 par bhejein. Call 0305-5550536 Link: hxxps://crypto-double[.]vip/removed",
+  "source": "whatsapp",
+  "date": "2026-11-27",
+  "_truth": "L"
+ },
+ {
+  "id": "R158",
+  "text": "Crypto investment: 50,000 lagayein aur 7 din mein double paayein. Account opening fee 2500 JazzCash 0300-5550482 par bhejein. Call 0341-5550506 Link: hxxps://crypto-double[.]vip/removed",
+  "source": "whatsapp",
+  "date": "2026-11-27",
+  "_truth": "L"
+ },
+ {
+  "id": "R159",
+  "text": "Trading group join karein, rozana profit guaranteed. Membership fee 2500 0348-5550481 (Easypaisa) par transfer karein. WhatsApp 0305-5550536",
+  "source": "sms",
+  "date": "2026-11-23",
+  "_truth": "L"
+ },
+ {
+  "id": "R160",
+  "text": "Crypto investment: 50,000 lagayein aur 7 din mein double paayein. Account opening fee 1500 JazzCash 0300-5550482 par bhejein. Call 0331-5550505 Link: hxxps://crypto-double[.]vip/removed",
+  "source": "sms",
+  "date": "2026-12-06",
+  "_truth": "L"
+ },
+ {
+  "id": "R161",
+  "text": "Trading group join karein, rozana profit guaranteed. Membership fee 2000 0300-5550482 (JazzCash) par transfer karein. WhatsApp 0305-5550536",
+  "source": "call_transcript",
+  "date": "2026-11-24",
+  "_truth": "L"
+ },
+ {
+  "id": "R162",
+  "text": "Crypto investment: 1 lakh lagayein aur 7 din mein double paayein. Account opening fee 2000 Easypaisa 0348-5550481 par bhejein. Call 0304-5550535 Link: hxxps://crypto-double[.]vip/removed",
+  "source": "call_transcript",
+  "date": "2026-12-06",
+  "_truth": "L"
+ },
+ {
+  "id": "R163",
+  "text": "Trading group join karein, rozana profit guaranteed. Membership fee 2000 0348-5550481 (Easypaisa) par transfer karein. WhatsApp 0304-5550535 Link: hxxps://crypto-double[.]vip/removed",
+  "source": "call_transcript",
+  "date": "2026-11-19",
+  "_truth": "L"
+ },
+ {
+  "id": "R164",
+  "text": "Crypto investment: 50,000 lagayein aur 7 din mein double paayein. Account opening fee 3000 Easypaisa 0348-5550481 par bhejein. Call 0341-5550506",
+  "source": "sms",
+  "date": "2026-12-07",
+  "_truth": "L"
+ },
+ {
+  "id": "R165",
+  "text": "Trading group join karein, rozana profit guaranteed. Membership fee 2000 0300-5550482 (JazzCash) par transfer karein. WhatsApp 0304-5550535 Link: hxxps://crypto-double[.]vip/removed",
+  "source": "call_transcript",
+  "date": "2026-12-05",
+  "_truth": "L"
+ },
+ {
+  "id": "R166",
+  "text": "Trading group join karein, rozana profit guaranteed. Membership fee 2500 0300-5550482 (JazzCash) par transfer karein. WhatsApp 0341-5550506 Link: hxxps://crypto-double[.]vip/removed",
+  "source": "sms",
+  "date": "2026-11-23",
+  "_truth": "L"
+ },
+ {
+  "id": "R167",
+  "text": "WhatsApp office se bol rahe hain, aap ka account hack hua hai aur suspend ho raha hai. Recovery fee 3000 JazzCash 0302-5550491 par bhejein. Call 0345-5550538",
+  "source": "call_transcript",
+  "date": "2026-12-09",
+  "_truth": "M"
+ },
+ {
+  "id": "R168",
+  "text": "WhatsApp office se bol rahe hain, aap ka account hack hua hai aur suspend ho raha hai. Recovery fee 3000 JazzCash 0302-5550491 par bhejein. Call 0337-5550537",
+  "source": "whatsapp",
+  "date": "2026-12-06",
+  "_truth": "M"
+ },
+ {
+  "id": "R169",
+  "text": "WhatsApp office se bol rahe hain, aap ka account hack hua hai aur suspend ho raha hai. Recovery fee 1500 JazzCash 0302-5550491 par bhejein. Call 0345-5550538",
+  "source": "call_transcript",
+  "date": "2026-12-05",
+  "_truth": "M"
+ },
+ {
+  "id": "R170",
+  "text": "WhatsApp office se bol rahe hain, aap ka account hack hua hai aur suspend ho raha hai. Recovery fee 2000 JazzCash 0302-5550491 par bhejein. Call 0337-5550537",
+  "source": "call_transcript",
+  "date": "2026-12-09",
+  "_truth": "M"
+ },
+ {
+  "id": "R171",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 2500 JazzCash 0334-5550539 par jama karwaein. Call 0305-5550540",
+  "source": "call_transcript",
+  "date": "2026-11-11",
+  "_truth": "noise"
+ },
+ {
+  "id": "R172",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 2500 JazzCash 0340-5550541 par jama karwaein. Call 0312-5550542",
+  "source": "sms",
+  "date": "2026-11-28",
+  "_truth": "noise"
+ },
+ {
+  "id": "R173",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 3000 Easypaisa 0332-5550543 par jama karwaein. Call 0346-5550544",
+  "source": "sms",
+  "date": "2026-12-02",
+  "_truth": "noise"
+ },
+ {
+  "id": "R174",
+  "text": "Purani gaari bohat sasti, token fee 3000 0300-5550545 (JazzCash) par bhejein. Call 0342-5550546",
+  "source": "whatsapp",
+  "date": "2026-12-08",
+  "_truth": "noise"
+ },
+ {
+  "id": "R175",
+  "text": "Bijli ka meter kat jayega. Baqaya charges 1500 Easypaisa 0310-5550547 par bhejein. Rabta 0318-5550548",
+  "source": "call_transcript",
+  "date": "2026-11-06",
+  "_truth": "noise"
+ },
+ {
+  "id": "R176",
+  "text": "Purani gaari bohat sasti, token fee 2000 0312-5550549 (Easypaisa) par bhejein. Call 0313-5550550",
+  "source": "sms",
+  "date": "2026-11-08",
+  "_truth": "noise"
+ },
+ {
+  "id": "R177",
+  "text": "Plot ki balloting mein aap ka number nikla hai. Token fee 2500 0319-5550551 (JazzCash) par bhejein. 0300-5550552",
+  "source": "call_transcript",
+  "date": "2026-11-09",
+  "_truth": "noise"
+ },
+ {
+  "id": "R178",
+  "text": "Bijli ka meter kat jayega. Baqaya charges 2500 Easypaisa 0333-5550553 par bhejein. Rabta 0302-5550554",
+  "source": "whatsapp",
+  "date": "2026-11-11",
+  "_truth": "noise"
+ },
+ {
+  "id": "R179",
+  "text": "Visa lag gaya hai. Embassy fee 1500 JazzCash 0333-5550555 par bhejein. Contact 0347-5550556",
+  "source": "whatsapp",
+  "date": "2026-12-03",
+  "_truth": "noise"
+ },
+ {
+  "id": "R180",
+  "text": "Visa lag gaya hai. Embassy fee 2500 Easypaisa 0315-5550557 par bhejein. Contact 0330-5550558",
+  "source": "sms",
+  "date": "2026-11-26",
+  "_truth": "noise"
+ },
+ {
+  "id": "R181",
+  "text": "Bank officer bol raha hoon, aap ka card band ho raha hai. Verification fee 2500 Easypaisa 0307-5550559 par bhejein. Call 0301-5550560",
+  "source": "sms",
+  "date": "2026-11-04",
+  "_truth": "noise"
+ },
+ {
+  "id": "R182",
+  "text": "Bank officer bol raha hoon, aap ka card band ho raha hai. Verification fee 2000 Easypaisa 0338-5550561 par bhejein. Call 0304-5550562",
+  "source": "sms",
+  "date": "2026-12-02",
+  "_truth": "noise"
+ },
+ {
+  "id": "R183",
+  "text": "Bijli ka meter kat jayega. Baqaya charges 3000 JazzCash 0311-5550563 par bhejein. Rabta 0304-5550564",
+  "source": "call_transcript",
+  "date": "2026-11-29",
+  "_truth": "noise"
+ },
+ {
+  "id": "R184",
+  "text": "Bank officer bol raha hoon, aap ka card band ho raha hai. Verification fee 2000 Easypaisa 0316-5550565 par bhejein. Call 0331-5550566",
+  "source": "whatsapp",
+  "date": "2026-12-06",
+  "_truth": "noise"
+ },
+ {
+  "id": "R185",
+  "text": "Plot ki balloting mein aap ka number nikla hai. Token fee 1500 0337-5550567 (Easypaisa) par bhejein. 0347-5550568",
+  "source": "call_transcript",
+  "date": "2026-11-23",
+  "_truth": "noise"
+ },
+ {
+  "id": "R186",
+  "text": "Purani gaari bohat sasti, token fee 2500 0302-5550569 (Easypaisa) par bhejein. Call 0313-5550570",
+  "source": "whatsapp",
+  "date": "2026-11-06",
+  "_truth": "noise"
+ },
+ {
+  "id": "R187",
+  "text": "Purani gaari bohat sasti, token fee 3000 0337-5550571 (Easypaisa) par bhejein. Call 0343-5550572",
+  "source": "whatsapp",
+  "date": "2026-11-20",
+  "_truth": "noise"
+ },
+ {
+  "id": "R188",
+  "text": "Purani gaari bohat sasti, token fee 2500 0312-5550573 (JazzCash) par bhejein. Call 0335-5550574",
+  "source": "whatsapp",
+  "date": "2026-11-27",
+  "_truth": "noise"
+ },
+ {
+  "id": "R189",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 2500 Easypaisa 0309-5550575 par jama karwaein. Call 0345-5550576",
+  "source": "whatsapp",
+  "date": "2026-12-08",
+  "_truth": "noise"
+ },
+ {
+  "id": "R190",
+  "text": "Plot ki balloting mein aap ka number nikla hai. Token fee 2500 0348-5550577 (Easypaisa) par bhejein. 0346-5550578",
+  "source": "whatsapp",
+  "date": "2026-11-30",
+  "_truth": "noise"
+ },
+ {
+  "id": "R191",
+  "text": "Purani gaari bohat sasti, token fee 1500 0302-5550579 (JazzCash) par bhejein. Call 0332-5550580",
+  "source": "call_transcript",
+  "date": "2026-11-26",
+  "_truth": "noise"
+ },
+ {
+  "id": "R192",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 2000 JazzCash 0334-5550581 par jama karwaein. Call 0312-5550582",
+  "source": "sms",
+  "date": "2026-12-04",
+  "_truth": "noise"
+ },
+ {
+  "id": "R193",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 2500 JazzCash 0306-5550583 par jama karwaein. Call 0314-5550584",
+  "source": "call_transcript",
+  "date": "2026-12-05",
+  "_truth": "noise"
+ },
+ {
+  "id": "R194",
+  "text": "Aap ka BISP payment 50,000 manzoor hua. Fee 2000 JazzCash 0313-5550585 par bhejein. Rabta 0336-5550586",
+  "source": "call_transcript",
+  "date": "2026-12-01",
+  "_truth": "noise"
+ },
+ {
+  "id": "R195",
+  "text": "Visa lag gaya hai. Embassy fee 2000 Easypaisa 0305-5550587 par bhejein. Contact 0314-5550588",
+  "source": "whatsapp",
+  "date": "2026-11-30",
+  "_truth": "noise"
+ },
+ {
+  "id": "R196",
+  "text": "Aap ka BISP payment 25,000 manzoor hua. Fee 3000 Easypaisa 0307-5550589 par bhejein. Rabta 0346-5550590",
+  "source": "whatsapp",
+  "date": "2026-11-16",
+  "_truth": "noise"
+ },
+ {
+  "id": "R197",
+  "text": "Bank officer bol raha hoon, aap ka card band ho raha hai. Verification fee 2500 JazzCash 0347-5550591 par bhejein. Call 0333-5550592",
+  "source": "call_transcript",
+  "date": "2026-11-20",
+  "_truth": "noise"
+ },
+ {
+  "id": "R198",
+  "text": "Bijli ka meter kat jayega. Baqaya charges 1500 JazzCash 0334-5550593 par bhejein. Rabta 0318-5550594",
+  "source": "whatsapp",
+  "date": "2026-11-03",
+  "_truth": "noise"
+ },
+ {
+  "id": "R199",
+  "text": "Plot ki balloting mein aap ka number nikla hai. Token fee 3000 0315-5550595 (JazzCash) par bhejein. 0315-5550596",
+  "source": "whatsapp",
+  "date": "2026-11-15",
+  "_truth": "noise"
+ },
+ {
+  "id": "R200",
+  "text": "Plot ki balloting mein aap ka number nikla hai. Token fee 1500 0342-5550597 (JazzCash) par bhejein. 0315-5550598",
+  "source": "call_transcript",
+  "date": "2026-11-23",
+  "_truth": "noise"
+ },
+ {
+  "id": "R201",
+  "text": "Visa lag gaya hai. Embassy fee 2000 JazzCash 0331-5550599 par bhejein. Contact 0317-5550600",
+  "source": "call_transcript",
+  "date": "2026-11-18",
+  "_truth": "noise"
+ },
+ {
+  "id": "R202",
+  "text": "Visa lag gaya hai. Embassy fee 3000 JazzCash 0337-5550601 par bhejein. Contact 0341-5550602",
+  "source": "sms",
+  "date": "2026-11-16",
+  "_truth": "noise"
+ },
+ {
+  "id": "R203",
+  "text": "Visa lag gaya hai. Embassy fee 2500 Easypaisa 0342-5550603 par bhejein. Contact 0300-5550604",
+  "source": "call_transcript",
+  "date": "2026-11-17",
+  "_truth": "noise"
+ },
+ {
+  "id": "R204",
+  "text": "Bank officer bol raha hoon, aap ka card band ho raha hai. Verification fee 3000 JazzCash 0306-5550605 par bhejein. Call 0310-5550606",
+  "source": "call_transcript",
+  "date": "2026-11-27",
+  "_truth": "noise"
+ },
+ {
+  "id": "R205",
+  "text": "Bijli ka meter kat jayega. Baqaya charges 2000 JazzCash 0346-5550607 par bhejein. Rabta 0303-5550608",
+  "source": "sms",
+  "date": "2026-11-11",
+  "_truth": "noise"
+ },
+ {
+  "id": "R206",
+  "text": "Visa lag gaya hai. Embassy fee 3000 JazzCash 0344-5550609 par bhejein. Contact 0316-5550610",
+  "source": "whatsapp",
+  "date": "2026-12-03",
+  "_truth": "noise"
+ },
+ {
+  "id": "R207",
+  "text": "Aap ka BISP payment 25,000 manzoor hua. Fee 2000 JazzCash 0347-5550611 par bhejein. Rabta 0319-5550612",
+  "source": "call_transcript",
+  "date": "2026-11-17",
+  "_truth": "noise"
+ },
+ {
+  "id": "R208",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 2500 JazzCash 0308-5550613 par jama karwaein. Call 0335-5550614",
+  "source": "call_transcript",
+  "date": "2026-11-24",
+  "_truth": "noise"
+ },
+ {
+  "id": "R209",
+  "text": "Bank officer bol raha hoon, aap ka card band ho raha hai. Verification fee 2000 Easypaisa 0342-5550615 par bhejein. Call 0303-5550616",
+  "source": "call_transcript",
+  "date": "2026-12-04",
+  "_truth": "noise"
+ },
+ {
+  "id": "R210",
+  "text": "Bank officer bol raha hoon, aap ka card band ho raha hai. Verification fee 2000 Easypaisa 0334-5550617 par bhejein. Call 0338-5550618",
+  "source": "whatsapp",
+  "date": "2026-11-04",
+  "_truth": "noise"
+ },
+ {
+  "id": "R211",
+  "text": "Bijli ka meter kat jayega. Baqaya charges 2000 JazzCash 0330-5550619 par bhejein. Rabta 0339-5550620",
+  "source": "sms",
+  "date": "2026-11-11",
+  "_truth": "noise"
+ },
+ {
+  "id": "R212",
+  "text": "Bijli ka meter kat jayega. Baqaya charges 2500 JazzCash 0308-5550621 par bhejein. Rabta 0335-5550622",
+  "source": "sms",
+  "date": "2026-11-08",
+  "_truth": "noise"
+ },
+ {
+  "id": "R213",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 3000 JazzCash 0312-5550623 par jama karwaein. Call 0331-5550624",
+  "source": "whatsapp",
+  "date": "2026-11-15",
+  "_truth": "noise"
+ },
+ {
+  "id": "R214",
+  "text": "Scholarship manzoor ho gayi hai. Admission fee 2500 Easypaisa 0330-5550625 par jama karwaein. Call 0334-5550626",
+  "source": "whatsapp",
+  "date": "2026-11-10",
+  "_truth": "noise"
+ },
+ {
+  "id": "R215",
+  "text": "Purani gaari bohat sasti, token fee 2500 0318-5550627 (Easypaisa) par bhejein. Call 0304-5550628",
+  "source": "whatsapp",
+  "date": "2026-11-29",
+  "_truth": "noise"
+ }
+]

@@ -1,0 +1,91 @@
+{
+    "type": "bundle",
+    "id": "bundle--832536fb-ec3d-419c-9182-fea7b2713023",
+    "objects": [
+        {
+            "type": "marking-definition",
+            "spec_version": "2.1",
+            "id": "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82",
+            "created": "2017-01-20T00:00:00.000Z",
+            "definition_type": "tlp",
+            "name": "TLP:AMBER",
+            "definition": {
+                "tlp": "amber"
+            }
+        },
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--2a9a1994-b46c-4d12-b636-e1709a138608",
+            "created": "2026-12-18T20:36:48.576165Z",
+            "modified": "2026-12-18T20:36:48.576165Z",
+            "name": "BEHROOPIA",
+            "identity_class": "system"
+        },
+        {
+            "type": "x-mobile-wallet-account",
+            "spec_version": "2.1",
+            "id": "x-mobile-wallet-account--834b7cfd-2d7c-4e3f-9d52-289114bce6dc",
+            "value": "0302XXX0491",
+            "provider": "mobile-wallet"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--6cfd3c66-2024-4e4c-a7a2-58c1eac5ce0a",
+            "value": "0337XXX0537",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--2929c6a4-dddf-4e84-bc44-c59ce953b797",
+            "value": "0345XXX0538",
+            "country_code": "PK"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--231627f5-3cd2-4d31-990e-47066239bebd",
+            "created_by_ref": "identity--2a9a1994-b46c-4d12-b636-e1709a138608",
+            "created": "2026-12-18T20:36:48.57655Z",
+            "modified": "2026-12-18T20:36:48.57655Z",
+            "name": "RING-12 mule wallets (Moderate evidence)",
+            "description": "Investigative lead only (evidence strength: Moderate, supporting reports: 4; STIX confidence=50 is an ordinal tier, not calibrated probability or proof of guilt). Numbers masked.",
+            "pattern": "[x-mobile-wallet-account:value = '0302XXX0491']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-01T00:00:00Z",
+            "confidence": 50,
+            "object_marking_refs": [
+                "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+            ]
+        },
+        {
+            "type": "grouping",
+            "spec_version": "2.1",
+            "id": "grouping--0712cba0-8710-49dc-a316-c12815ce2cd8",
+            "created_by_ref": "identity--2a9a1994-b46c-4d12-b636-e1709a138608",
+            "created": "2026-12-18T20:36:48.577091Z",
+            "modified": "2026-12-18T20:36:48.577091Z",
+            "name": "RING-12",
+            "context": "suspicious-activity",
+            "object_refs": [
+                "x-mobile-wallet-account--834b7cfd-2d7c-4e3f-9d52-289114bce6dc",
+                "x-phone-number--6cfd3c66-2024-4e4c-a7a2-58c1eac5ce0a",
+                "x-phone-number--2929c6a4-dddf-4e84-bc44-c59ce953b797",
+                "indicator--231627f5-3cd2-4d31-990e-47066239bebd"
+            ],
+            "labels": [
+                "Pretext",
+                "Contact",
+                "Trust-building",
+                "Cash-out"
+            ],
+            "confidence": 50,
+            "object_marking_refs": [
+                "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+            ]
+        }
+    ]
+}

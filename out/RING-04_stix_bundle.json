@@ -1,0 +1,129 @@
+{
+    "type": "bundle",
+    "id": "bundle--ee2d7b8b-2808-4fad-a5e6-87c2f64096cf",
+    "objects": [
+        {
+            "type": "marking-definition",
+            "spec_version": "2.1",
+            "id": "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82",
+            "created": "2017-01-20T00:00:00.000Z",
+            "definition_type": "tlp",
+            "name": "TLP:AMBER",
+            "definition": {
+                "tlp": "amber"
+            }
+        },
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--cb7c55a5-be77-4f78-bd9b-8d365e451587",
+            "created": "2026-12-18T20:36:48.537922Z",
+            "modified": "2026-12-18T20:36:48.537922Z",
+            "name": "BEHROOPIA",
+            "identity_class": "system"
+        },
+        {
+            "type": "x-mobile-wallet-account",
+            "spec_version": "2.1",
+            "id": "x-mobile-wallet-account--51bed8c2-3ef2-4864-9585-760ebb403bf3",
+            "value": "0341XXX0422",
+            "provider": "mobile-wallet"
+        },
+        {
+            "type": "x-mobile-wallet-account",
+            "spec_version": "2.1",
+            "id": "x-mobile-wallet-account--501cfa18-48e1-4135-91dc-6d9682d77099",
+            "value": "0347XXX0421",
+            "provider": "mobile-wallet"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--a2a9bf86-2ac7-4992-b78b-d9c238088514",
+            "value": "0309XXX0513",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--14ebb924-cdab-4215-831e-ad52a160f9e2",
+            "value": "0311XXX0510",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--e4e4d010-df5c-4fe9-ae63-5e0025e5634f",
+            "value": "0311XXX0511",
+            "country_code": "PK"
+        },
+        {
+            "type": "x-phone-number",
+            "spec_version": "2.1",
+            "id": "x-phone-number--80864e10-b9fc-427f-a8f3-145fee4d5751",
+            "value": "0334XXX0512",
+            "country_code": "PK"
+        },
+        {
+            "type": "url",
+            "spec_version": "2.1",
+            "id": "url--eafe0cdb-5bb3-5205-9b7a-03adc6cea583",
+            "value": "hxxps://asaan-qarza[.]info"
+        },
+        {
+            "type": "url",
+            "spec_version": "2.1",
+            "id": "url--79e3dcc3-d030-5e22-aad9-b730edac0f98",
+            "value": "hxxps://fori-loan[.]click"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f90935a8-37d7-4976-b673-63aa86a5e3a6",
+            "created_by_ref": "identity--cb7c55a5-be77-4f78-bd9b-8d365e451587",
+            "created": "2026-12-18T20:36:48.538709Z",
+            "modified": "2026-12-18T20:36:48.538709Z",
+            "name": "RING-04 mule wallets (Strong evidence)",
+            "description": "Investigative lead only (evidence strength: Strong, supporting reports: 17; STIX confidence=75 is an ordinal tier, not calibrated probability or proof of guilt). Numbers masked.",
+            "pattern": "[x-mobile-wallet-account:value = '0341XXX0422']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-01T00:00:00Z",
+            "confidence": 75,
+            "object_marking_refs": [
+                "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+            ]
+        },
+        {
+            "type": "grouping",
+            "spec_version": "2.1",
+            "id": "grouping--8748f5dc-a827-4e0d-9002-f5de84df8b34",
+            "created_by_ref": "identity--cb7c55a5-be77-4f78-bd9b-8d365e451587",
+            "created": "2026-12-18T20:36:48.539454Z",
+            "modified": "2026-12-18T20:36:48.539454Z",
+            "name": "RING-04",
+            "context": "suspicious-activity",
+            "object_refs": [
+                "x-mobile-wallet-account--51bed8c2-3ef2-4864-9585-760ebb403bf3",
+                "x-mobile-wallet-account--501cfa18-48e1-4135-91dc-6d9682d77099",
+                "x-phone-number--a2a9bf86-2ac7-4992-b78b-d9c238088514",
+                "x-phone-number--14ebb924-cdab-4215-831e-ad52a160f9e2",
+                "x-phone-number--e4e4d010-df5c-4fe9-ae63-5e0025e5634f",
+                "x-phone-number--80864e10-b9fc-427f-a8f3-145fee4d5751",
+                "url--eafe0cdb-5bb3-5205-9b7a-03adc6cea583",
+                "url--79e3dcc3-d030-5e22-aad9-b730edac0f98",
+                "indicator--f90935a8-37d7-4976-b673-63aa86a5e3a6"
+            ],
+            "labels": [
+                "Pretext",
+                "Contact",
+                "Trust-building",
+                "Cash-out"
+            ],
+            "confidence": 75,
+            "object_marking_refs": [
+                "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+            ]
+        }
+    ]
+}

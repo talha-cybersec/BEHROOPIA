@@ -1,0 +1,34 @@
+[
+ {
+  "mode": "distinct",
+  "reports": 6000,
+  "planted_rings": 40,
+  "rings_found": 40,
+  "planted_rings_in_one_piece": 40,
+  "pairwise_precision": 1.0,
+  "pairwise_recall": 1.0,
+  "noise_reports_wrongly_in_rings": 7,
+  "campaigns": 8,
+  "seconds": {
+   "extract": 0.6,
+   "cluster": 4.4,
+   "graph": 0.1
+  }
+ },
+ {
+  "mode": "shared",
+  "reports": 6000,
+  "planted_rings": 40,
+  "rings_found": 39,
+  "planted_rings_in_one_piece": 40,
+  "pairwise_precision": 0.95,
+  "pairwise_recall": 1.0,
+  "noise_reports_wrongly_in_rings": 7,
+  "campaigns": 4,
+  "seconds": {
+   "extract": 0.5,
+   "cluster": 6.1,
+   "graph": 0.1
+  }
+ }
+]
