@@ -25,7 +25,9 @@ def check(text):
     hit_u = [u for u in e.get("urls", []) if u in known_u]
     saved_id = lambda n, known: n if n in known else extract.norm(pseudonymize.fake(n))
     hit_w = [saved_id(w["number"], known_w) for w in e["wallets"] if saved_id(w["number"], known_w) in known_w]
-    hit_p = [saved_id(p, known_p) for p in e["phones"] if saved_id(p, known_p) in known_p]
+    hit_w += [saved_id(p, known_w) for p in e["phones"] if saved_id(p, known_w) in known_w]
+    hit_w = list(dict.fromkeys(hit_w))
+    hit_p = [saved_id(p, known_p) for p in e["phones"] if saved_id(p, known_p) in known_p and saved_id(p, known_w) not in known_w]
 
     score = 0.0
     similar = 0

@@ -5,6 +5,7 @@
 - **Private salt:** `BEHROOPIA_SALT` keeps saved IDs from being checked against known numbers.
 - **Links disabled in stored data:** links are saved as `hxxps://example[.]xyz/removed` and are still recognised by the extractor.
 - **Dashboard:** pages no longer fail when the data has no rings or wallets yet.
+- **Scam Check fix:** a known scam wallet is now recognised in any wording, for example "is wallet par bhejein 0300...". Ring and accuracy results are unchanged.
 - **Tests:** 4 new tests, 28 in total.
 - The two evaluation datasets are not included; see `datasets/README.md`.
 

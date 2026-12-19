@@ -5,6 +5,8 @@ import json, os, re
 PHONE = re.compile(r"(?:\+92|0092|92|0)[ -]?3\d{2}[ -]?\d{3}[ -]?\d{4}")
 URL = re.compile(r"(?:https?://|www\.)?[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9-]+)*\.(?:com|net|org|xyz|pk|info|top|site|online|link|app|me|co|cc|click|live|shop|icu|vip)\b(?:/[^\s]*)?", re.I)
 WALLET_CTX = re.compile(r"(fee|charges|jazzcash|easypaisa)\W+(?:\w+\W+){0,3}$", re.I)
+PAY_CTX = re.compile(r"\bpar\s+bhej\w*\W*$", re.I)
+MONEY = re.compile(r"fee|charges|wallet|jazz\s?cash|easy\s?paisa|\bpaisa|\bpaise|\braqam", re.I)
 
 ORGS = {"JazzCash": r"jazz\s?cash", "Easypaisa": r"easy\s?paisa", "BISP": r"bisp|benazir",
         "FBR": r"\bfbr\b|challan", "Courier": r"parcel|courier|customs", "Travel agent": r"umrah|hajj", "PTA": r"\bpta\b", "Army": r"army", "NADRA": r"nadra", "Bank": r"bank"}
@@ -83,7 +85,7 @@ def extract_rules(text):
         after = text[m.end():m.end() + 15]
         if re.search(r"(call|rabta|number|contact)\W*$", before, re.I):
             phones.append(n)                              # 'Call 03xx..' = contact number
-        elif WALLET_CTX.search(before):
+        elif WALLET_CTX.search(before) or (PAY_CTX.search(before) and MONEY.search(re.split(r"[.!?]", text[:m.start()])[-1])):
             ctx = before + " " + after
             prov = next((p for p in ("JazzCash", "Easypaisa") if re.search(p, ctx, re.I)), "Unknown")
             wallets.append({"number": n, "provider": prov})

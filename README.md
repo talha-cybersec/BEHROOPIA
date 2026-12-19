@@ -14,6 +14,8 @@ It reads scam messages in **Roman Urdu, Urdu and English**, pulls out the wallet
 
 > Semester project for **Cyber Threat Intelligence**, Department of Cyber Security, Air University Islamabad.
 > Full project report: [`docs/BEHROOPIA_Project_Report.pdf`](docs/BEHROOPIA_Project_Report.pdf)
+>
+> Demo video (2.5 minutes): [`docs/BEHROOPIA_Demo.mp4`](docs/BEHROOPIA_Demo.mp4)
 
 ![All fraud rings found in the demo data](docs/images/all_rings.png)
 
@@ -193,7 +195,7 @@ BEHROOPIA/
 ├── datasets/                  # How to get the evaluation datasets
 ├── out/                       # Sample output: STIX bundles, reports, test results
 ├── tests/                     # 28 automated tests
-└── docs/                      # Project report, screenshots, changelog
+└── docs/                      # Project report, demo video, screenshots, changelog
 ```
 
 ## ⚠️ Limitations

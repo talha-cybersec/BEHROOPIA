@@ -28,6 +28,10 @@ def test_phone_vs_wallet_context_extraction():
     assert [w["number"] for w in res["wallets"]] == ["03005550101"]
     assert res["wallets"][0]["provider"] == "JazzCash"
     assert res["phones"] == ["03995550999"]
+    for msg in ("Fee 1500 is wallet par bhejein 0345-5550102", "JazzCash fee 900 is number par bhejein: 0345-5550102"):
+        assert [w["number"] for w in extract.extract_rules(msg)["wallets"]] == ["03455550102"]
+    res = checker.check("is number par bhejein 0345-5550102")
+    assert res["is_scam"] and res["wallet_hits"] == ["0345XXX0102"]
 
 
 def test_url_extraction_normalization_and_defanging():
