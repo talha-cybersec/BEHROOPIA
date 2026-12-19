@@ -98,7 +98,7 @@ def extract_rules(text):
             "tricks": tricks, "asks": asks}
 
 def extract_llm(text):
-    """Optional: Claude API se extraction. Fail ho to None."""
+    """Optional: LLM API se extraction. Fail ho to None."""
     key = os.getenv("ANTHROPIC_API_KEY")
     if not key: return None
     try:
