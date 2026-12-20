@@ -36,7 +36,16 @@ Never share your token.
 
 USE YOUR OWN REAL DATA (optional)
 ---------------------------------
-Put your messages in data\real_raw.txt, one message per line, then type:
+From phones (easiest): open the dashboard, go to "Add Real Data", upload each phone's
+SMS Backup & Restore .xml file, untick anything that is not a scam, and click the add button.
+
+From phones with a command: copy the .xml files into the folder, then type:
+.venv\Scripts\python.exe import_sms.py phone1.xml phone2.xml
+Open data\real_raw.txt and delete any line that is not a scam or has a name in it.
+
+By hand: put your messages in data\real_raw.txt, one message per line.
+
+Then type:
 .venv\Scripts\python.exe run_all.py --real-only
 Read "Use your own real data" in README.md first.
 

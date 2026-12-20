@@ -1,6 +1,7 @@
 """Asli messages ko safe banata hai: har asli number ek hi nakli number (03XX-555NNNN) se badal deta hai.
 Linking barqarar rehti hai (same number = same nakli number) lekin asli number kahin save nahi hota.
-Use: asli messages data/real_raw.txt mein daalo (har message alag line par), phir:  python pseudonymize.py
+Use: asli messages data/real_raw.txt mein daalo (har message alag line par, chahein to shuru mein "2026-12-01 | "), phir:  python pseudonymize.py
+Naye messages purane reports ke saath jurte hain; jo message pehle se hai woh dobara nahi aata.
 Sirf unhi logon ke messages jinhon ne ijazat di ho; naam wagaira haath se hata do."""
 import datetime
 import hashlib
@@ -55,28 +56,55 @@ def pseudonymize_text(text):
     return t
 
 
-def run(src="data/real_raw.txt", dst="data/real_reports.json"):
-    if not os.path.exists(src):
-        print(src, "nahi mili")
+DATED = re.compile(r"^(\d{4}-\d{2}-\d{2})\s*\|\s*(.+)$")
+DST = "data/real_reports.json"
+
+
+def load(dst=DST):
+    if not os.path.exists(dst):
         return []
-    out = []
-    with open(src, encoding="utf-8") as f:
-        for i, line in enumerate(f, 1):
-            line = line.strip()
-            if not line:
-                continue
-            t = extract.defang_links(pseudonymize_text(line))
-            out.append({
-                "id": f"REAL{i:03d}",
-                "text": t,
-                "source": "crowd",
-                "date": str(datetime.date.today()),
-                "_truth": "real",
-            })
+    with open(dst, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def safe_text(text):
+    return extract.defang_links(pseudonymize_text(re.sub(r"\s+", " ", str(text or "")).strip()))
+
+
+def add_messages(messages, dst=DST, source="crowd"):
+    out = load(dst)
+    seen = {r["text"] for r in out}
+    last = max((int(r["id"][4:]) for r in out if str(r.get("id", "")).startswith("REAL") and r["id"][4:].isdigit()), default=0)
+    today = str(datetime.date.today())
+    added = []
+    for date, text in messages:
+        t = safe_text(text)
+        if not t or t in seen:
+            continue
+        seen.add(t)
+        last += 1
+        rec = {"id": f"REAL{last:03d}", "text": t, "source": source, "date": date or today, "added": today, "_truth": "real"}
+        out.append(rec)
+        added.append(rec)
     os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
     with open(dst, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print(len(out), "asli (pseudonymized) reports ->", dst)
+    return added, out
+
+
+def run(src="data/real_raw.txt", dst=DST):
+    if not os.path.exists(src):
+        print(src, "nahi mili")
+        return load(dst)
+    msgs = []
+    with open(src, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                m = DATED.match(line)
+                msgs.append((m.group(1), m.group(2)) if m else ("", line))
+    added, out = add_messages(msgs, dst)
+    print(len(added), "naye asli (pseudonymized) reports, kul", len(out), "->", dst)
     return out
 
 

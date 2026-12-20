@@ -1,12 +1,12 @@
 """BEHROOPIA dashboard. Chalane ke liye:  python -m streamlit run app.py
 """
-import os, json, datetime, tempfile, collections
+import os, io, json, datetime, tempfile, collections
 import streamlit as st
 import streamlit.components.v1 as components
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
-import checker, extract, wallet_intel, intel, graph_viz, pseudonymize
+import checker, extract, wallet_intel, intel, graph_viz, pseudonymize, import_sms
 
 st.set_page_config(page_title="BEHROOPIA", page_icon="🕵️", layout="wide")
 
@@ -52,7 +52,7 @@ def wallet_counts():
 # ---------------- sidebar ----------------
 st.sidebar.markdown("## 🕵️ BEHROOPIA")
 st.sidebar.caption("Pakistan Scam Network Unmasking")
-page = st.sidebar.radio("Menu", ["Command Center", "Overview", "Scam Check", "Wallet Check", "Fraud Rings", "IOC Explorer", "PIRs", "Intel Reports", "Block Priority", "Impact", "TTP & STIX", "Analyst Workbench", "Evaluation", "Requirements"], label_visibility="collapsed")
+page = st.sidebar.radio("Menu", ["Command Center", "Overview", "Scam Check", "Add Real Data", "Wallet Check", "Fraud Rings", "IOC Explorer", "PIRs", "Intel Reports", "Block Priority", "Impact", "TTP & STIX", "Analyst Workbench", "Evaluation", "Requirements"], label_visibility="collapsed")
 st.sidebar.divider()
 st.sidebar.caption("Prototype. Data zyada tar synthetic hai. Rings = investigative leads (evidence strength ke saath), saboot nahi. Numbers masked.")
 
@@ -178,6 +178,76 @@ elif page == "Scam Check":
                 st.cache_data.clear(); st.success("Ho gaya. Command Center, Fraud Rings aur IOC Explorer mein dekhein.")
         with st.expander("Technical detail"):
             st.json({k: res[k] for k in ("similarity", "similar_reports", "wallet_hits", "url_hits", "phone_hits", "ring")})
+
+# ---------------- Add Real Data ----------------
+elif page == "Add Real Data":
+    st.title("Add Real Data")
+    st.caption("Doston ke phones se asli scam messages laayen. Har naya message purane data ke upar jurta hai: purana data kabhi nahi hat-ta, dataset barhta rehta hai.")
+    real = pseudonymize.load()
+    real_ids = {r["id"] for r in real}
+    real_rings = [x for x in ana["rings"] if set(x.get("report_ids", [])) & real_ids]
+    today = str(datetime.date.today())
+    c = st.columns(4)
+    kpi(c[0], len(real), "Asli reports (kul)")
+    kpi(c[1], sum(1 for r in real if r.get("added") == today), "Aaj jure")
+    kpi(c[2], sum(1 for r in real if extract.extract_rules(r["text"])["wallets"]), "Asli reports jin mein wallet hai")
+    kpi(c[3], len(real_rings), "Rings jin mein asli reports")
+    if st.session_state.get("add_result"):
+        n_new, n_total, rings_before = st.session_state.pop("add_result")
+        st.success(f"{n_new} naye asli reports jur gaye (kul {n_total}). Pipeline dobara chali: rings {rings_before} se {len(ana['rings'])}.")
+    if real:
+        grow = collections.Counter(r.get("added", "v1.0 data") for r in real)
+        keys = sorted(grow, key=lambda k: (k != "v1.0 data", k))
+        tot, rows = 0, []
+        for k in keys:
+            tot += grow[k]; rows.append({"Kab jure": k, "Asli reports (kul)": tot})
+        fig = px.bar(pd.DataFrame(rows), x="Kab jure", y="Asli reports (kul)", color_discrete_sequence=[GREEN])
+        fig.update_layout(height=230, margin=dict(l=0, r=0, t=10, b=0), template="plotly_dark"); fig.update_xaxes(type="category")
+        st.plotly_chart(fig, width="stretch")
+    with st.expander("Phone se SMS backup kaise banayein"):
+        st.markdown("1. Android par **SMS Backup & Restore** (SyncTech) install karein.\n"
+                    "2. **Keep this phone backed up** → sirf **Messages** on → phone mein save → **Back up now**.\n"
+                    "3. Banne wali `.xml` file yahan upload karein. File sirf aap ke laptop par parhi jati hai, online nahi jati, aur save nahi hoti.")
+    files = st.file_uploader("SMS backup (.xml) ya scam messages ki list (.txt)", type=["xml", "txt"], accept_multiple_files=True)
+    all_senders = st.checkbox("Company names / short codes (OPTP, Ufone, 8558) wale messages bhi dekhein")
+    st.caption("Sirf anjaan phone numbers (03xx/landline) se aaye scam jaise messages chune jate hain. Saved contacts, bank/wallet alerts, OTP aur aam chats chhor diye jate hain.")
+    if files:
+        have = {r["text"] for r in real}
+        picked, seen = [], set()
+        for f in files:
+            if f.name.lower().endswith(".xml"):
+                try:
+                    found, checked = import_sms.from_xml(io.BytesIO(f.getvalue()), all_senders)
+                except Exception:
+                    st.error(f"{f.name} parhi nahi ja saki. Kya yeh SMS Backup & Restore ki .xml file hai?"); continue
+            else:
+                found, checked = import_sms.from_text(f.getvalue().decode("utf-8", "ignore"))
+            st.caption(f"{f.name}: {checked} messages dekhe, {len(found)} scam jaise mile")
+            for date, body in found:
+                safe = pseudonymize.safe_text(body)
+                if safe in seen: continue
+                seen.add(safe)
+                picked.append({"Shamil karein": safe not in have, "Date": date or "-", "Message (numbers masked)": import_sms.masked(body),
+                               "Halat": "naya" if safe not in have else "pehle se project mein", "_body": body})
+        if not picked:
+            st.info("In files mein koi scam jaisa message nahi mila.")
+        else:
+            st.warning("Har message dekh lein: jo scam nahi, ya jis mein kisi ka naam ho, uska tick hata dein.")
+            edited = st.data_editor(pd.DataFrame(picked).drop(columns=["_body"]), hide_index=True, width="stretch", key="add_editor",
+                                    disabled=["Date", "Message (numbers masked)", "Halat"],
+                                    column_config={"Shamil karein": st.column_config.CheckboxColumn(width="small"),
+                                                   "Message (numbers masked)": st.column_config.TextColumn(width="large")})
+            chosen = [(picked[i]["Date"] if picked[i]["Date"] != "-" else "", picked[i]["_body"]) for i in range(len(picked))
+                      if bool(edited.iloc[i]["Shamil karein"]) and picked[i]["Halat"] == "naya"]
+            if st.button(f"➕ {len(chosen)} messages project mein shamil karein", type="primary", disabled=not chosen):
+                added, out = pseudonymize.add_messages(chosen)
+                rings_before = len(ana["rings"])
+                with st.spinner("Pipeline chal rahi hai (extraction, clustering, rings, STIX)..."):
+                    st.session_state["plog"] = intel.run_pipeline()
+                st.cache_data.clear()
+                st.session_state["add_result"] = (len(added), len(out), rings_before)
+                st.rerun()
+    st.caption("Asli numbers save nahi hote: har number ek nakli ID (03XX-555NNNN) se badal jata hai, links band kar diye jate hain. Sirf unhi logon ke messages jinhon ne ijazat di ho.")
 
 # ---------------- Wallet Check ----------------
 elif page == "Wallet Check":

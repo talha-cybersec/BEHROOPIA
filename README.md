@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-3776AB?style=flat&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![STIX](https://img.shields.io/badge/STIX-2.1-5C2D91?style=flat)
-![Tests](https://img.shields.io/badge/tests-28%20passing-2EA44F?style=flat)
+![Tests](https://img.shields.io/badge/tests-35%20passing-2EA44F?style=flat)
 ![Status](https://img.shields.io/badge/status-v1.0%20complete-2EA44F?style=flat)
 
 A *behroopia* is a performer who keeps changing his disguise. Online scammers do the same: one day a JazzCash lucky draw, the next day a BISP officer, always from a new SIM. **The story and the phone number change, but the money still has to reach a wallet.** BEHROOPIA follows that wallet.
@@ -24,7 +24,7 @@ It reads scam messages in **Roman Urdu, Urdu and English**, pulls out the wallet
 The system is **complete and working**. What it needs to become more useful is **more real scam data**.
 
 - The demo data is mostly **synthetic**: 215 made-up reports with 12 gangs planted inside, so that we could check whether the system finds them. It also has 43 real messages and 3 sample advisory lines.
-- The same code **runs on real data**. Put your messages in one text file and run one command: see [Use your own real data](#-use-your-own-real-data).
+- The same code **runs on real data**. Upload friends' SMS backups on the **Add Real Data** page, or put messages in one text file: see [Use your own real data](#-use-your-own-real-data). New data is always **added on top**, so the dataset keeps growing and nothing old is lost.
 - None of our 43 real messages contained a wallet number, so **no real gang has been identified yet**. With real, consented reports from a wallet company, a telecom company or the public, the same pipeline can look for real gangs.
 
 ## ✨ Features
@@ -32,6 +32,7 @@ The system is **complete and working**. What it needs to become more useful is *
 | Feature | What it does |
 |---|---|
 | **Scam Check** | Paste a message and get a verdict with the reasons. It knows the difference between *"send your OTP"* (scam) and *"do not share your OTP"* (real bank alert) |
+| **Add Real Data** | Upload an SMS backup from a phone. The scam messages are picked out, you tick the ones to keep, and the analysis reruns with them |
 | **Wallet Check** | Type a number before sending money and see how many reports it has |
 | **Fraud Rings** | Interactive map that links reports through shared wallets and websites |
 | **Block Priority** | Shows a wallet company which wallets to check first to cut off the most scams |
@@ -50,6 +51,8 @@ The system is **complete and working**. What it needs to become more useful is *
 | ![Wallet Check](docs/images/wallet_check.png) | ![Block Priority](docs/images/block_priority.png) |
 | **Overview** | **Wallet blocking vs number blocking** |
 | ![Overview](docs/images/overview.png) | ![Impact](docs/images/impact.png) |
+| **Add Real Data** (made-up backup) | |
+| ![Add Real Data](docs/images/add_real_data.png) | |
 
 The dashboard text is in Roman Urdu, because it is made for Pakistani users.
 
@@ -107,27 +110,53 @@ python -m streamlit run app.py
 
 ## 🔎 Use your own real data
 
-1. Create `data/real_raw.txt` with **one message per line**. [`data/real_raw.example.txt`](data/real_raw.example.txt) shows the format.
-2. Choose a private salt, so nobody can check a known number against your saved IDs:
+Real rings need **real scam messages that contain a wallet number**. Public news and complaint sites almost never show the full wallet, so the best source is people's phones. One phone usually has 5 to 20 scam SMS. A ring only appears when the same wallet or link shows up on **different** phones, so collect from as many phones as you can (15 to 30 is a good target).
 
-   ```bat
-   set BEHROOPIA_SALT=any-long-private-text
-   ```
+### From phones, on the dashboard (easiest)
 
-   On Linux or macOS use `export BEHROOPIA_SALT=any-long-private-text`. Keep the same salt for every run and for the dashboard.
-3. Run the pipeline without the synthetic data:
+1. On each Android phone, install **SMS Backup & Restore** (by SyncTech), choose **Keep this phone backed up**, turn on **Messages** only and back up to the phone. Copy the `.xml` file to the laptop.
+2. Open the dashboard and go to **Add Real Data**. Upload one or more backup files.
+3. The scam messages are shown with numbers masked. Untick any that are not scams or that contain someone's name.
+4. Click **Add to project**. The messages are added on top of the old data and the analysis reruns, so new rings show up straight away.
+
+The file is read on your own laptop. It is not uploaded anywhere and not saved; only the ticked messages are kept, in pseudonymized form.
+
+### From phones, with a command
+
+When you have many files at once:
 
    ```bash
-   python run_all.py --real-only
-   python -m streamlit run app.py
+   python import_sms.py phone_ali.xml phone_sara.xml
    ```
+
+   Both ways read only the inbox, and only messages from **ordinary phone numbers** (03xx or landline) that are not saved contacts. Company senders such as *OPTP*, *Ufone* or *8558*, bank and wallet alerts, OTPs and normal chats are left out. A message from an unknown number needs one red flag (a link, a block threat, a prize, a fee) to be picked. Add `--all-senders` to also check company names and short codes.
+3. The picked messages are **added** to `data/real_raw.txt` with their date. Open that file and delete any line that is not a scam or that contains someone's name.
+4. Run `python run_all.py --real-only` and open the dashboard.
+
+`import_sms.py` also reads a text file of hand-picked messages, either one per line or in `Date: ... / Text: ...` blocks.
+
+### By hand
+
+Create `data/real_raw.txt` with **one message per line**. You can start a line with the date, like `2026-12-01 | message`. [`data/real_raw.example.txt`](data/real_raw.example.txt) shows the format. Then run `python run_all.py --real-only`.
+
+New messages are **added** to `data/real_reports.json`. Messages that are already there are skipped, so running it twice is safe.
+
+### About the salt
+
+The 43 real messages in this repository were saved with the **default salt**. New messages link to them only if you keep the default. For a real deployment with new data, start fresh with your own private salt, so nobody can check a known number against your saved IDs:
+
+```bat
+set BEHROOPIA_SALT=any-long-private-text
+```
+
+On Linux or macOS use `export BEHROOPIA_SALT=any-long-private-text`. Keep the same salt for every run and for the dashboard.
 
 To go back to the demo data, run `python run_all.py`. Reports sent through the dashboard or the Discord bot are included in both modes.
 
 **Before you load real messages**
 
 - Use only messages from people who agreed to share them, and remove names by hand. The system replaces numbers, CNICs and emails, but not names.
-- `data/real_raw.txt` holds the original numbers. It is in `.gitignore` and must never be uploaded.
+- `data/real_raw.txt` and the `.xml` backups hold the original numbers and private messages. They are in `.gitignore` and must never be uploaded. Delete the backups once they are imported.
 - Original numbers are not kept after processing. A company that wants to act on a wallet has to look it up in its own records.
 - Saved IDs have the form `03XX-555NNNN`, which gives 10,000 IDs per network prefix. That is fine for a prototype. **For thousands of real wallets, make the ID longer in `pseudonymize.py`**, or two different wallets could get the same ID.
 
@@ -153,7 +182,7 @@ The bot reads text only. Usernames and user IDs are never saved. New reports app
 ## 🧪 Tests and evaluation
 
 ```bash
-python -m pytest -v          # 28 tests, no token or internet needed
+python -m pytest -v          # 35 tests, no token or internet needed
 python evaluate.py           # checks the result against the planted gangs
 python scale.py 6000         # large synthetic test
 python dataset_eval.py       # needs the two datasets, see datasets/README.md
@@ -169,6 +198,7 @@ BEHROOPIA/
 ├── run_all.py                 # Runs the whole pipeline (--real-only for real data)
 │
 ├── collector.py               # Collect: public advisories
+├── import_sms.py              # Collect: scam messages from phone SMS backups
 ├── pseudonymize.py            # Protect: replaces numbers, CNICs and emails
 ├── ingest.py                  # Joins all sources into one file
 ├── extract.py                 # Finds wallets, phones, links, tricks (Urdu supported)
@@ -176,7 +206,7 @@ BEHROOPIA/
 ├── stix_export.py             # STIX 2.1 bundles
 ├── report.py                  # Weekly report
 │
-├── app.py                     # Streamlit dashboard (14 pages)
+├── app.py                     # Streamlit dashboard (15 pages)
 ├── graph_viz.py               # Interactive ring map
 ├── intel.py                   # PIRs, IOC table, intelligence reports, analyst feedback
 ├── wallet_intel.py            # Wallet Check and Block Priority
@@ -194,7 +224,7 @@ BEHROOPIA/
 ├── data/                      # Demo data (numbers replaced, links disabled)
 ├── datasets/                  # How to get the evaluation datasets
 ├── out/                       # Sample output: STIX bundles, reports, test results
-├── tests/                     # 28 automated tests
+├── tests/                     # 35 automated tests
 └── docs/                      # Project report, demo video, screenshots, changelog
 ```
 
@@ -203,6 +233,7 @@ BEHROOPIA/
 - The 12 rings in the demo are **planted, synthetic gangs**. They are not real people or real wallets.
 - A ring is a **lead, not proof**. Only the wallet company or the authorities can confirm who owns a wallet.
 - "No record found" does **not** mean a number is safe.
+- Scam Check misses some job scams that mention a "salary", because that word also appears in real bank messages.
 - Detection uses rules and text similarity, so new wording can be missed until the rules are updated.
 - The Neo4j and OpenCTI scripts are included but were not tested against live servers.
 

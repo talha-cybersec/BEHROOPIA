@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1 (December 2026, collecting more real data)
+- **Add Real Data page (15th dashboard page):** upload SMS backups from phones, see the scam messages with numbers masked, untick wrong ones and add the rest. The analysis reruns at once and the page shows how the real dataset has grown.
+- **The dataset only grows:** real messages, dashboard reports, bot reports and public advisories are all added on top of the old data. Nothing is replaced, and repeats are skipped.
+- **Phone import command:** new `import_sms.py` reads SMS Backup & Restore files (or a list of hand-picked messages) and adds the scam messages to `data/real_raw.txt` for review. It only checks messages from ordinary phone numbers that are not saved contacts, so company ads, bank alerts, OTPs and chats are left out. On one real inbox it picked 17 of 141 phone-number messages: every scam sent from a phone number except one job scam, plus 2 normal ads that the reviewer deletes.
+- **Real data fix:** `pseudonymize.py` now keeps the existing real reports, skips messages that are already there and continues the `REAL` numbering. Before this, adding new messages would have deleted the 43 real reports already in the repository. A line can start with a date (`2026-12-01 | message`).
+- **Public advisories:** `collector.py` now keeps public reports it collected before, even if a source page goes offline later, and keeps their original dates.
+- **Tests:** 7 new tests, 35 in total. Demo results are unchanged (261 reports, 12 rings).
+
 ## v1.0 (December 2026, first GitHub release)
 - **Real-data mode:** `python run_all.py --real-only` runs the pipeline without the synthetic reports.
 - **Private salt:** `BEHROOPIA_SALT` keeps saved IDs from being checked against known numbers.

@@ -23,3 +23,7 @@ wheels.zip
 .idea/
 Thumbs.db
 .DS_Store
+
+# Phone backups (private messages)
+*.xml
+!tests/**/*.xml
